@@ -1,0 +1,53 @@
+{
+  "ferdi_id": "FERDI-DATA-0002",
+  "title": "Indicateur de vulnérabilité physique au changement climatique",
+  "description": "**L’indicateur de vulnérabilité physique au changement climatique (PVCCI) mesure les chocs climatiques et l'exposition des pays (PVCCI national) et de leurs territoires (PVCCI Subnational) à ces chocs.**\n\n<br />\n\nDepuis 2001, la Ferdi calcule et met à jour un indicateur de vulnérabilité physique au changement climatique (PVCCI). Ce travail a fait l’objet de plusieurs documents de travail, de brèves avant d’être publié dans *Ecological Economics* ([Feindouno, Guillaumont et Simonet, 2020](https://ferdi.fr/publications/the-physical-vulnerability-to-climate-change-index-an-index-to-be-used-for-international-policy)).\\\n\\\nLe PVCCI  mesure les risques géophysiques auxquels font face les pays en raison du changement climatique. Il est un indice structurel car reposant sur des facteurs exogènes qui sont indépendants des politiques présentes et futures des pays. Il a donc vocation à être utilisé dans la définition de l'[indice de vulnérabilités multidimensionnelles.](https://ferdi.fr/donnees/indice-de-vulnerabilite-multidimensionnelle)\\\n\\\nL’indice est construit pour 191 pays, et dans le but de mettre en évidence l’hétérogénéité de la vulnérabilité physique des territoires au changement climatique, un PVCCI désagrégé au niveau infranational a été récemment calculé ([Goujon, Santoni et Wagner, 2022](https://ferdi.fr/publications/the-physical-vulnerability-to-climate-change-index-computed-at-the-sub-national-level)). \n",
+  "license": "odc-by",
+  "tags": [
+    "adaptation-au-changement-climatique",
+    "analyse-territoriale",
+    "changement-climatique",
+    "developpement-durable",
+    "donnees-de-recherche",
+    "donnees-environnementales",
+    "donnees-infranationales",
+    "economie-du-climat",
+    "exposition-climatique",
+    "ferdi",
+    "indicateurs-climatiques",
+    "indice-de-vulnerabilite",
+    "open-data",
+    "pays-en-developpement",
+    "pvcci",
+    "resilience-climatique",
+    "risques-climatiques",
+    "vulnerabilite-climatique",
+    "vulnerabilite-multidimensionnelle",
+    "vulnerabilite-physique"
+  ],
+  "created_at": "2026-06-01T09:45:46.666000+00:00",
+  "last_modified": "2026-06-01T09:47:01.194000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-de-vulnerabilite-physique-au-changement-climatique/",
+  "datagouv_id": "6a1d54ca0b2bbd218c12ff27",
+  "publications": [
+    {
+      "datagouv_id": "6a1d54ca0b2bbd218c12ff27",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateur-de-vulnerabilite-physique-au-changement-climatique/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "450248e4-af7e-49fa-be8b-3e10e75cd933",
+          "title": "donnees-indicateur-de-vulnerabilite-physique-au-changement-climatique.xlsx",
+          "format": "xlsx",
+          "url": "https://static.data.gouv.fr/resources/indicateur-de-vulnerabilite-physique-au-changement-climatique/20260601-094547/donnees-indicateur-de-vulnerabilite-physique-au-changement-climatique.xlsx",
+          "filesize": 150874,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "created_at": "2026-06-01T09:45:47.669000+00:00",
+          "last_modified": "2026-06-01T09:46:36.098000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

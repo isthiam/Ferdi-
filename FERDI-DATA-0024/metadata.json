@@ -1,0 +1,39 @@
+{
+  "ferdi_id": "FERDI-DATA-0024",
+  "title": "Indicateur des termes de l'échange environnementaux",
+  "description": "**Cet indicateur proposé par Jean-Marie Grether et Nicole A. Mathys mesure le rapport entre la teneur en pollution d’un dollar d’exportations et la teneur en pollution d’un dollar d’importation.**\n\n<br />\n\nIl y a un peu moins de quinze ans, Werner Antweiler a introduit le concept de Termes de l’échange environnementaux (Pollution Terms of Trade, PTT), et l’a défini comme le rapport entre le contenu moyen en pollution des exportations et le contenu moyen en pollution des importations. \\\n\\\nIntuitivement, cet indice devrait être inversement corrélé avec les gains nets environnementaux liés au commerce de biens puisque un pays peut choisir de se spécialiser dans la production de biens « propres » et d’importer les biens « sales » de ses partenaires (ce qui le conduit alors à un indice PTT inférieur à 1). Cette problématique est clairement liée à l’argument du « paradis du pollueur » selon lequel les pays à réglementation environnementale plus laxiste, très souvent des pays du Sud, tendent à attirer les industries polluantes, enregistrant ainsi des indices PTT plus élevés que ceux des pays riches.\n",
+  "license": "odc-by",
+  "tags": [
+    "commerce",
+    "commerce-et-environnement-pollution-termes-de-lechange-environnementaux-ptt-commerce-international-empreinte-environnementale-developpement-durable-ferdi",
+    "environnement",
+    "ferdi",
+    "pollution",
+    "termes-echange"
+  ],
+  "created_at": "2026-06-02T16:10:14.969000+00:00",
+  "last_modified": "2026-06-03T14:10:20.703000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-des-termes-de-lechange-environnementaux-2/",
+  "datagouv_id": "6a1f00675d5e28ba963e70a3",
+  "publications": [
+    {
+      "datagouv_id": "6a1f00675d5e28ba963e70a3",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateur-des-termes-de-lechange-environnementaux-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "1f98833b-c697-4013-b420-bbcfba87160a",
+          "title": "donnees-indicateurs-des-termes-de-l-echange-environnementaux-termes-de.xls",
+          "format": "xls",
+          "url": "https://ferdi.fr/dl/df-EW2bPcpbvbjo125QNGAUQWS5/donnees-indicateurs-des-termes-de-l-echange-environnementaux-termes-de.xls",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:15.700000+00:00",
+          "last_modified": "2026-06-02T16:10:15.700000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

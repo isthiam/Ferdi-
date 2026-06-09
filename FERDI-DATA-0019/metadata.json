@@ -1,0 +1,49 @@
+{
+  "ferdi_id": "FERDI-DATA-0019",
+  "title": "Indicateurs de sélectivité de l'aide",
+  "description": "Les indicateurs de sélectivité proposés par Sylviane Guillaumont-Jeanneney et Gwénolé Le Velly reposent sur l’idée que la qualité des politiques économiques des pays receveurs ne doit pas être le seul critère d’évaluation de la qualité de l’allocation de l’aide des donneurs.\n\n<br />\n\nIci la sélectivité de l’aide désigne une répartition géographique de l’aide donnant la préférence à la bonne gouvernance, et / ou à la pauvreté, à la vulnérabilité structurelle et à la faiblesse du capital humain des pays receveurs. Les indicateurs de sélectivité de l’aide pour chaque donneur sont alors calculés sous la forme de profils moyens des pays receveurs de son aide relatifs à chacun des quatre critères retenus. La mise à jour 2011 permet à ces indicateurs d'être maintenant disponibles sur la période 2003-2009.\n",
+  "license": "odc-by",
+  "tags": [
+    "aide-au-developpement",
+    "ferdi",
+    "gouvernance",
+    "pauvrete",
+    "selectivite"
+  ],
+  "created_at": "2026-06-02T16:09:58.259000+00:00",
+  "last_modified": "2026-06-03T12:57:07.193000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-selectivite-de-laide-2/",
+  "datagouv_id": "6a1f005658e3a791e5e02b9b",
+  "publications": [
+    {
+      "datagouv_id": "6a1f005658e3a791e5e02b9b",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-selectivite-de-laide-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "e0e6c36d-c074-4787-a089-46ed5f67aa03",
+          "title": "ferdi-i12-les-indicateurs-de-selectivite-de-l-aide-version-revisee-de-i06.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-wKJXhKHobNHaTUH2ctJPsBS2/ferdi-i12-les-indicateurs-de-selectivite-de-l-aide-version-revisee-de-i06.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:59.753000+00:00",
+          "last_modified": "2026-06-02T16:09:59.753000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "02cb3c6b-8ef2-40de-8f01-70efd9e0406b",
+          "title": "donnees-indicateurs-de-selectivite-de-l-aide.xls",
+          "format": "xls",
+          "url": "https://ferdi.fr/dl/df-EYwcCFB5xxXrp6YzaZA6uhoZ/donnees-indicateurs-de-selectivite-de-l-aide.xls",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:59.511000+00:00",
+          "last_modified": "2026-06-02T16:09:59.511000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

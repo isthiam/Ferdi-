@@ -1,0 +1,72 @@
+{
+  "ferdi_id": "FERDI-DATA-0014",
+  "title": "Evaluer la corruption : comment comparer les indicateurs ?",
+  "description": "**La corruption, en affaiblissant les cadres institutionnels au travers desquels les acteurs économiques interagissent, constitue un frein important au développement économique. Par nature, ce phénomène est difficilement quantifiable.**\n\n<br />\n\nDe nombreuses initiatives ont vu le jour au cours des deux dernières décennies avec pour objectif de produire des mesures fiables de la corruption. Toutefois, pour un chercheur, il n’est pas aisé de se repérer dans la « jungle » de ces indicateurs de la corruption. Une étude approfondie de ces indicateurs s’impose souvent comme une première étape indispensable pour appréhender la corruption en tant que sujet de recherche empirique.\n\nL’objectif des travaux de Frédéric Lesné est précisément d’évaluer les principaux types d’indicateurs qui sont utilisés de façon plus ou moins interchangeable depuis le milieu des années 1990 pour l’étude des déterminants et effets de la corruption à l’échelle macroéconomique : les indicateurs basés sur des évaluations d’experts, ceux formés à partir d’enquêtes de perception et d’expérience de ménages et de chefs d’entreprises, et les indicateurs composites de la corruption. Cette étude se concentre sur les indicateurs pluriannuels à couverture mondiale ou régionale qui fournissent des scores comparables entre pays et dans le temps.\n",
+  "license": "odc-by",
+  "tags": [
+    "corruption",
+    "corruption-gouvernance-institutions-transparence-indicateurs-de-corruption-perception-de-la-corruption-developpement-economique-donnees-de-recherche-ferdi",
+    "ferdi",
+    "gouvernance",
+    "indicateurs",
+    "macroeconomie"
+  ],
+  "created_at": "2026-06-02T16:09:43.414000+00:00",
+  "last_modified": "2026-06-03T12:31:47.523000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/evaluer-la-corruption-comment-comparer-les-indicateurs-2/",
+  "datagouv_id": "6a1f0047755058e0bde4d10e",
+  "publications": [
+    {
+      "datagouv_id": "6a1f0047755058e0bde4d10e",
+      "url": "https://www.data.gouv.fr/fr/datasets/evaluer-la-corruption-comment-comparer-les-indicateurs-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "3cf5226a-944a-48db-a476-1f5a085517eb",
+          "title": "ferdi-i16-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-Ua88LNVcCT1zvCNMWL9CA63i/ferdi-i16-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:45.510000+00:00",
+          "last_modified": "2026-06-02T16:09:45.510000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "8bc6d1b4-9f05-434f-8c51-d6bd8037874e",
+          "title": "ferdi-i16-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-2eCfTKLvU5n4Ch9w1yfGmXfR/ferdi-i16-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:45.261000+00:00",
+          "last_modified": "2026-06-02T16:09:45.261000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "9f37decd-b6e8-4b3f-91ba-029acae2ec8b",
+          "title": "ferdi-b80-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-JMjQR3uY6ChJqWeFxApHy3kK/ferdi-b80-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:45.077000+00:00",
+          "last_modified": "2026-06-02T16:09:45.077000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "c8d45c75-894e-4c97-811e-03d313804c16",
+          "title": "ferdi-b80-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-SRuzftYepMKa6gAfV93CBRnK/ferdi-b80-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:44.813000+00:00",
+          "last_modified": "2026-06-02T16:09:44.813000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

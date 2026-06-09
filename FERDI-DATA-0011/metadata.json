@@ -1,0 +1,106 @@
+{
+  "ferdi_id": "FERDI-DATA-0011",
+  "title": "Indicateurs démographiques, mortalité infanto-juvénile et fécondité en Afrique sub-saharienne",
+  "description": "**La Ferdi bénéficie d’un important travail de reconstitution de séries annuelles, relatives à la mortalité infanto-juvénile, à la fécondité et au niveau d'instruction en Afrique Sub-Saharienne par Michel Garenne, Directeur de recherches à l’IRD.**\n\n<br />\n\nSur le plan statistique, une grande incertitude entoure la qualité des données démographiques relatives à la mortalité, à la fécondité et à l'éducation. La couverture temporelle de ces données est aussi généralement faible.\n\nLa Ferdi bénéficie d’un important travail de reconstitution de séries annuelles, relatives à la mortalité infanto-juvénile, à la fécondité et au niveau d'instruction en Afrique Sub-Saharienne par Michel Garenne, chercheur à l'Institut Pasteur. Ces séries sont mises au point à partir des enquêtes DHS et sont sans doute les plus fiables dont on puisse disposer à ce jour. Ces séries, mises à jour régulièrement, couvrent plus d'une trentaine de pays africains sur la période de 1950 à nos jours.\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique-sub-saharienne",
+    "demographie",
+    "demographie-mortalite-infantile-fecondite-education-afrique-subsaharienne-dhs-developpement-humain-series-temporelles-ferdi",
+    "dhs",
+    "fecondite",
+    "ferdi",
+    "mortalite-infantile"
+  ],
+  "created_at": "2026-06-02T16:09:35.151000+00:00",
+  "last_modified": "2026-06-03T12:11:14.413000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-demographiques-mortalite-infanto-juvenile-et-fecondite-en-afrique-sub-saharienne-2/",
+  "datagouv_id": "6a1f003f5c2e2dde054f68c0",
+  "publications": [
+    {
+      "datagouv_id": "6a1f003f5c2e2dde054f68c0",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-demographiques-mortalite-infanto-juvenile-et-fecondite-en-afrique-sub-saharienne-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "2e1bae24-9e64-4ddd-9862-3793a0db8df9",
+          "title": "reconstruction-des-tendances-de-fecondite-en-milieu-urbain-et-rural-de.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-FYYgFi6hFga6EJxb1VRNnXNJ/reconstruction-des-tendances-de-fecondite-en-milieu-urbain-et-rural-de.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:37.185000+00:00",
+          "last_modified": "2026-06-02T16:09:37.185000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "6f700f07-3e9c-44ef-92c2-d6a57a9bd78f",
+          "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-Te547G3zkFaTmzLhemxNZpsR/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:37.026000+00:00",
+          "last_modified": "2026-06-02T16:09:37.026000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "8755d4c6-dc55-4e11-ae94-636ad73e15d4",
+          "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xls",
+          "format": "xls",
+          "url": "https://ferdi.fr/dl/df-VuLK59tnqMNQW6Jg1wPcEJaY/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xls",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:36.816000+00:00",
+          "last_modified": "2026-06-02T16:09:36.816000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "c88a2fe1-babd-41e1-967c-ebf299e8ca1e",
+          "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-B8vSjzb7n8DUyEVJRVzcS4FL/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:36.653000+00:00",
+          "last_modified": "2026-06-02T16:09:36.653000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "b1185f86-03af-48f5-a47a-374ce48ca136",
+          "title": "series-statistiques-2015-reconstruction-des-tendances-de-fecondite-en.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-LV2f1FkiijoPfVFCubnTW81b/series-statistiques-2015-reconstruction-des-tendances-de-fecondite-en.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:36.313000+00:00",
+          "last_modified": "2026-06-02T16:09:36.313000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "f491923f-1bad-4d4d-a472-d72b0fb3374f",
+          "title": "series-statistiques-2015-periodes-tendances-du-niveau-d-instruction-en.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-eCVWj8A1gLUgNkpKxbUEuyNH/series-statistiques-2015-periodes-tendances-du-niveau-d-instruction-en.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:36.196000+00:00",
+          "last_modified": "2026-06-02T16:09:36.196000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "8fa733de-d16b-4010-ad8b-6820fa1ecf39",
+          "title": "series-statistiques-cohortes-2015-tendances-du-niveau-d-instruction-en.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-ZNR45ypqhHM6nopg4fxH7n6Q/series-statistiques-cohortes-2015-tendances-du-niveau-d-instruction-en.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:36.022000+00:00",
+          "last_modified": "2026-06-02T16:09:36.022000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

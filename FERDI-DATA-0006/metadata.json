@@ -1,0 +1,61 @@
+{
+  "ferdi_id": "FERDI-DATA-0006",
+  "title": "Base de données CoSMMA : Collaborative Smart Mapping of Mini-grid Action",
+  "description": "**Une cartographie intelligente des projets d’électrification décentralisée**\n\n<br />\n\nLa FERDI a initié un projet de cartographie intelligente des projets d’électrification décentralisée, la CoSMMA : Collaborative Smart Mapping of Mini-grid Action.\n\nL’ambition du projet CoSMMA est d’établir une cartographie intelligente des effets produits par les projets d’électrification décentralisée et d’identifier les meilleures pratiques. A cette fin la CoSMMA documente pour chaque projet ses caractéristiques techniques, économiques et organisationnelles ainsi que les effets observés par des évaluateurs de ces projets sur le bien-être économique social et environnemental des populations concernées.\n\nA ce jour, la base de données CoSMMA a collecté  2712 effets produits par 403 projets d’électrification décentralisée relevés par les auteurs de 125 études évaluatives publiées pour la plupart dans des revues scientifiques ou sinon dans des documents de travail soumis à comité de lecture.\n\nLa croissance au cours du temps des mises en service de systèmes décentralisés évalués dans des publications est le reflet de l’intérêt croissant porté par les développeurs aux projets d’électrification décentralisée.\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique",
+    "electrification-decentralisee",
+    "electrification-decentralisee-mini-reseaux-energie-acces-a-lelectricite-developpement-durable-impact-social-impact-environnemental-cosmma-ferdi",
+    "energie",
+    "ferdi",
+    "mini-grids"
+  ],
+  "created_at": "2026-06-02T16:09:22.750000+00:00",
+  "last_modified": "2026-06-03T09:50:07.735000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-cosmma-collaborative-smart-mapping-of-mini-grid-action-2/",
+  "datagouv_id": "6a1f003361d6b632aa05d853",
+  "publications": [
+    {
+      "datagouv_id": "6a1f003361d6b632aa05d853",
+      "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-cosmma-collaborative-smart-mapping-of-mini-grid-action-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "048f2957-1a3e-4399-b8a9-a9ca69b9f213",
+          "title": "data-cosmma-excel-file.xls",
+          "format": "xls",
+          "url": "https://ferdi.fr/dl/df-pVdSurLL6iDT9YWanzB2iE3m/data-cosmma-excel-file.xls",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:24.354000+00:00",
+          "last_modified": "2026-06-02T16:09:24.354000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "9fb8fc36-8476-4902-8d39-b5f1e02f1d8a",
+          "title": "read-me-collaborative-smart-mapping-of-mini-grid-action-cosmma.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-5jTgXxc3HJWxyxL3fT9hsczW/read-me-collaborative-smart-mapping-of-mini-grid-action-cosmma.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:24.174000+00:00",
+          "last_modified": "2026-06-02T16:09:24.174000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "7d2de294-1127-4719-b8ab-d430f0592fda",
+          "title": "data-cosmma-stata-file-recommande.dta",
+          "format": "dta",
+          "url": "https://ferdi.fr/dl/df-qcgBpgN3aLA39uJ83AzUGR9g/data-cosmma-stata-file-recommande.dta",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:23.933000+00:00",
+          "last_modified": "2026-06-02T16:09:23.933000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

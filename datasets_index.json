@@ -1,0 +1,1257 @@
+[
+  {
+    "ferdi_id": "FERDI-DATA-0001",
+    "title": "Cartographie des investisseurs d’impact en Afrique",
+    "description": "Cette cartographie recense de la manière la plus exhaustive possible les investisseurs d’impact opérant sur le continent africain et fournit des informations générales sur ces derniers.\n\n<br />\n\nDans le cadre de sa Chaire Investissement d’Impact, la Fondation pour les Études et Recherches sur le Développement International (Ferdi) a réalisé en 2024 une [étude afin d’identifier les investisseurs d’impact](https://ferdi.fr/publications/l-investissement-d-impact-en-afrique-enseignements-d-une-cartographie-du-secteur) opérant en Afrique et d’évaluer leurs caractéristiques. La base de données qui accompagne cette étude est en libre accès sur cette page et comprend : \n\n* les données d'étude (fichier Excel)\n* un document \"Méthodologie\" à lire avant utilisation des données.\n\nSi la base de données est librement accessible et téléchargeable, il convient de ne pas l’utiliser pour un usage commercial. En outre, à chaque utilisation, les utilisateurs doivent citer l’étude initiale dans sa version française ou anglaise :  \n\n*  Léon, F. et Rabary, S. (2024). « L’investissement d’impact en Afrique : enseignements d’une cartographie du secteur », Rapport Ferdi, 84 p. \n* Léon, F. and Rabary, S. (2024). “Impact investing in Africa: a 2024 analytical map”, FERDI Report, 76 p.  \n",
+    "license": "odc-by",
+    "tags": [
+      "afrique",
+      "analyse-sectorielle",
+      "capital-investissement",
+      "cartographie",
+      "developpement-durable",
+      "developpement-economique",
+      "donnees-de-recherche",
+      "esg",
+      "ferdi",
+      "finance-a-impact",
+      "finance-durable",
+      "financement-du-developpement",
+      "fonds-dinvestissement",
+      "impact-environnemental",
+      "impact-social",
+      "inclusion-financiere",
+      "investissement-dimpact",
+      "investisseurs-dimpact",
+      "odd",
+      "open-data"
+    ],
+    "created_at": "2026-06-02T09:28:43.832000+00:00",
+    "last_modified": "2026-06-02T09:29:00.943000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique-1/",
+    "datagouv_id": "6a1ea24c70ba35b76e4576e1",
+    "publications": [
+      {
+        "datagouv_id": "6a1ea24c70ba35b76e4576e1",
+        "url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique-1/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "f8060bbd-15a7-4b21-8436-600c1e5403f3",
+            "title": "a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique.pdf",
+            "format": "pdf",
+            "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092846/a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique.pdf",
+            "filesize": 196878,
+            "mime": "application/pdf",
+            "created_at": "2026-06-02T09:28:46.237000+00:00",
+            "last_modified": "2026-06-02T09:28:46.401000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "8b5644dc-314e-40e4-b93d-e2348d29c65b",
+            "title": "to-read-methodology-mapping-of-africa-s-impact-investors.pdf",
+            "format": "pdf",
+            "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092845/to-read-methodology-mapping-of-africa-s-impact-investors.pdf",
+            "filesize": 172999,
+            "mime": "application/pdf",
+            "created_at": "2026-06-02T09:28:46.170000+00:00",
+            "last_modified": "2026-06-02T09:28:46.305000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "f7a9f864-0a4e-47b9-9cf4-52b30c47a709",
+            "title": "database-impact-investing-in-africa-ferdi-2025.xlsx",
+            "format": "xlsx",
+            "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092845/database-impact-investing-in-africa-ferdi-2025.xlsx",
+            "filesize": 78312,
+            "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "created_at": "2026-06-02T09:28:46.109000+00:00",
+            "last_modified": "2026-06-02T09:28:46.603000+00:00",
+            "checksum": null
+          }
+        ]
+      },
+      {
+        "datagouv_id": "675859aad5dddd8cbfa26b69",
+        "url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique/",
+        "account": "Compte personnel (Issakha THIAM)",
+        "resources": [
+          {
+            "id": "e8f44168-4fce-4c3d-831c-67d9fc87d00c",
+            "title": "a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique (1).pdf",
+            "format": "pdf",
+            "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique/20241210-150931/a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique-1-.pdf",
+            "filesize": 196878,
+            "mime": null,
+            "created_at": "2024-12-10T15:09:31.369000+00:00",
+            "last_modified": "2024-12-10T15:09:31.500000+00:00",
+            "checksum": {
+              "type": "sha1",
+              "value": "4338217d58f7e3e651b28a0e684830b996417885"
+            }
+          },
+          {
+            "id": "e59a681d-a939-4b8c-aaa9-c552380e69e3",
+            "title": "database-impact-investing-in-africa-ferdi.xlsx",
+            "format": "xlsx",
+            "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique/20241210-150931/database-impact-investing-in-africa-ferdi.xlsx",
+            "filesize": 66723,
+            "mime": null,
+            "created_at": "2024-12-10T15:09:31.348000+00:00",
+            "last_modified": "2024-12-10T15:09:31.476000+00:00",
+            "checksum": {
+              "type": "sha1",
+              "value": "3f12df33db0dfe62378f77c5ede18a334a1d056d"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0002",
+    "title": "Indicateur de vulnérabilité physique au changement climatique",
+    "description": "**L’indicateur de vulnérabilité physique au changement climatique (PVCCI) mesure les chocs climatiques et l'exposition des pays (PVCCI national) et de leurs territoires (PVCCI Subnational) à ces chocs.**\n\n<br />\n\nDepuis 2001, la Ferdi calcule et met à jour un indicateur de vulnérabilité physique au changement climatique (PVCCI). Ce travail a fait l’objet de plusieurs documents de travail, de brèves avant d’être publié dans *Ecological Economics* ([Feindouno, Guillaumont et Simonet, 2020](https://ferdi.fr/publications/the-physical-vulnerability-to-climate-change-index-an-index-to-be-used-for-international-policy)).\\\n\\\nLe PVCCI  mesure les risques géophysiques auxquels font face les pays en raison du changement climatique. Il est un indice structurel car reposant sur des facteurs exogènes qui sont indépendants des politiques présentes et futures des pays. Il a donc vocation à être utilisé dans la définition de l'[indice de vulnérabilités multidimensionnelles.](https://ferdi.fr/donnees/indice-de-vulnerabilite-multidimensionnelle)\\\n\\\nL’indice est construit pour 191 pays, et dans le but de mettre en évidence l’hétérogénéité de la vulnérabilité physique des territoires au changement climatique, un PVCCI désagrégé au niveau infranational a été récemment calculé ([Goujon, Santoni et Wagner, 2022](https://ferdi.fr/publications/the-physical-vulnerability-to-climate-change-index-computed-at-the-sub-national-level)). \n",
+    "license": "odc-by",
+    "tags": [
+      "adaptation-au-changement-climatique",
+      "analyse-territoriale",
+      "changement-climatique",
+      "developpement-durable",
+      "donnees-de-recherche",
+      "donnees-environnementales",
+      "donnees-infranationales",
+      "economie-du-climat",
+      "exposition-climatique",
+      "ferdi",
+      "indicateurs-climatiques",
+      "indice-de-vulnerabilite",
+      "open-data",
+      "pays-en-developpement",
+      "pvcci",
+      "resilience-climatique",
+      "risques-climatiques",
+      "vulnerabilite-climatique",
+      "vulnerabilite-multidimensionnelle",
+      "vulnerabilite-physique"
+    ],
+    "created_at": "2026-06-01T09:45:46.666000+00:00",
+    "last_modified": "2026-06-01T09:47:01.194000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-de-vulnerabilite-physique-au-changement-climatique/",
+    "datagouv_id": "6a1d54ca0b2bbd218c12ff27",
+    "publications": [
+      {
+        "datagouv_id": "6a1d54ca0b2bbd218c12ff27",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateur-de-vulnerabilite-physique-au-changement-climatique/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "450248e4-af7e-49fa-be8b-3e10e75cd933",
+            "title": "donnees-indicateur-de-vulnerabilite-physique-au-changement-climatique.xlsx",
+            "format": "xlsx",
+            "url": "https://static.data.gouv.fr/resources/indicateur-de-vulnerabilite-physique-au-changement-climatique/20260601-094547/donnees-indicateur-de-vulnerabilite-physique-au-changement-climatique.xlsx",
+            "filesize": 150874,
+            "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "created_at": "2026-06-01T09:45:47.669000+00:00",
+            "last_modified": "2026-06-01T09:46:36.098000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0003",
+    "title": "Base de données sur le financement public international de l’adaptation au changement climatique (2019-2023)",
+    "description": "Cette base de données originale combine les données du TOSSD et du Comité d'aide au développement (CAD) de l’OCDE sur le financement du développement lié au climat (FDLC) sur la période 2019-2023.\n\n<br />\n\nElle couvre les flux d’adaptation, exprimés en termes d’engagements, tant des institutions internationales que des bailleurs bilatéraux. Elle distingue les trois principaux types d’instruments utilisés par les bailleurs: dons, prêts concessionnels, prêts non concessionnels. \\\n\\\nLes données recensent, pour chaque pays bénéficiaire, les engagements déclarés en faveur de projets de développement comportant une composante adaptation. Les montants sont exprimés en dollars constants de 2023.\\\n\\\nÀ partir de cette banque de données, au sein de la Chaire Architecture internationale du financement du développement, la Ferdi a réalisé une étude statistique sur la finance internationale pour l’adaptation au changement climatique face aux besoins des pays en développement :\n\n* Hos T., Guillaumont Jeanneney S., Pugnet C. (2025) \"[La finance internationale pour l’adaptation au changement climatique face aux besoins des pays en développement](https://ferdi.fr/dl/df-Up5NmGKbzrpEHZ3kFhWrH2NS/wp362-la-finance-internationale-pour-l-adaptation-au-changement-climatique.pdf)\", *Document de travail* Ferdi P362, décembre .\n* Hos T., Guillaumont Jeanneney S., Pugnet C. (2026) \"[Climate finance for adaptation](https://ferdi.fr/dl/df-WzL6JB41v1WGheHg46JJDriv/ferdi-report-climate-finance-for-adaptation.pdf)\", FERDI Report, 60 p.\n\nPar ailleurs, dans le cadre d’un partenariat avec l’Agence Française de Développement, la Ferdi a réalisé une étude économétrique visant à identifier si la vulnérabilité au changement climatique a guidé l’allocation des financements d’adaptation, selon les des différents types de bailleurs et les instruments utilisés sur la période 2019–2023 : Feindouno S. \"La vulnérabilité au changement climatique guide-t-elle l’allocation des financements d’adaptation ? Analyse empirique des bailleurs et des instruments sur la période 2019–2023\".\n\nLa base de données originale qui a servi à ces deux études est en libre accès sur cette page et comprend :\n\n* les données sous forme de fichier Excel\n* un document  technique d’accompagnement intitulé \"Considérations Méthodologiques\", détaillant la construction de la base, les sources mobilisées, les traitements effectués, les conventions retenues ainsi que les limites d’interprétation. La lecture préalable de ce document est indispensable avant toute utilisation des données.\n\nBien que la base de données soit librement accessible et téléchargeable, elle ne peut être utilisée à des fins commerciales. En outre, toute utilisation des données doit mentionner l’étude initiale :  Hos T., Guillaumont Jeanneney S., Pugnet C. (2026) \"[Climate finance for adaptation](https://ferdi.fr/dl/df-WzL6JB41v1WGheHg46JJDriv/ferdi-report-climate-finance-for-adaptation.pdf)\", FERDI Report, 60 p. \n",
+    "license": "odc-by",
+    "tags": [
+      "cad",
+      "climat",
+      "developpement",
+      "fdlc",
+      "ferdi",
+      "financement",
+      "ocde",
+      "tossd"
+    ],
+    "created_at": "2026-05-29T09:57:10.196000+00:00",
+    "last_modified": "2026-06-01T16:51:31.064000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-le-financement-public-international-de-ladaptation-au-changement-climatique-2019-2023/",
+    "datagouv_id": "6a1962f6b02b75e0c1ed1dd7",
+    "publications": [
+      {
+        "datagouv_id": "6a1962f6b02b75e0c1ed1dd7",
+        "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-le-financement-public-international-de-ladaptation-au-changement-climatique-2019-2023/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "fd665acb-960d-4d29-be1a-90cc7d8a0300",
+            "title": "base-de-donnees-sur-le-financement-public-international-de-l-adaptation-au-chan-clima.xlsx",
+            "format": "xlsx",
+            "url": "https://static.data.gouv.fr/resources/base-de-donnees-sur-le-financement-public-international-de-ladaptation-au-changement-climatique-2019-2023/20260601-165126/base-de-donnees-sur-le-financement-public-international-de-l-adaptation-au-chan-clima.xlsx",
+            "filesize": 40744540,
+            "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "created_at": "2026-05-29T09:57:48.362000+00:00",
+            "last_modified": "2026-06-01T16:51:31.061000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "40277bc1-503e-48d5-83d3-37ffdccb4130",
+            "title": "Base de données sur le financement public international de l’adaptation au changement climatique (2019-2023)",
+            "format": "url",
+            "url": "https://ferdi.fr/donnees",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-05-29T10:01:27.737000+00:00",
+            "last_modified": "2026-05-29T22:02:11.317203+00:00",
+            "checksum": null
+          },
+          {
+            "id": "1fb8d039-7480-4bf3-9bec-eb2ba20fd65e",
+            "title": "methodology-database-on-international-public-finance-for-climate-change.pdf",
+            "format": "pdf",
+            "url": "https://static.data.gouv.fr/resources/base-de-donnees-sur-le-financement-public-international-de-ladaptation-au-changement-climatique-2019-2023/20260529-095712/methodology-database-on-international-public-finance-for-climate-change.pdf",
+            "filesize": 2505687,
+            "mime": "application/pdf",
+            "created_at": "2026-05-29T09:57:12.877000+00:00",
+            "last_modified": "2026-06-01T15:05:54.247000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0004",
+    "title": "Un indicateur de vulnérabilité économique (EVI) rétrospectif",
+    "description": "**La vulnérabilité économique peut être définie comme la probabilité que le développement économique d'un pays puisse être entravée par des chocs exogènes imprévus (Guillaumont, 2008 ; 2009). La Ferdi a contribué dans le passé à la définition de l'Indicateur de Vulnérabilité Economique (EVI) qui est un des trois critères servant à l'identification des Pays les Moins Avancés par les Nations Unies. Cet indicateur a également été proposé pour servir de critère d'allocation de l'aide publique au développement.**\n\n<br />\n\nCet indicateur est un indice synthétique de la vulnérabilité structurelle, indépendant de la résilience, composé de l'ampleur des chocs et de l'exposition aux chocs. L'EVI est la moyenne arithmétique simple de ces deux composantes, avec les pondérations suivantes dans l'indice 2012 et les examens de 2015  :\n\n\\- Le sous-indice d'exposition, qui est une moyenne pondérée de 5 indices composants : taille de la population, éloignement des marchés mondiaux, concentration des exportations, part des l'agriculture, la sylviculture et la pêche dans le PIB et la part de la population vivant dans une zone côtière peu élevée.\n\n- Le sous-indice des chocs, qui est une moyenne pondérée de 3 indices composants : les victimes de catastrophes naturelles, l'instabilité de la production agricole et l'instabilité dans les exportations de biens et de services. \n",
+    "license": "odc-by",
+    "tags": [
+      "chocs-externes",
+      "economic-vulnerability-index-evi-vulnerabilite-economique-pma-chocs-exogenes-developpement-durable-aide-au-developpement-donnees-ouvertes-ferdi",
+      "evi",
+      "ferdi",
+      "pays-en-developpement",
+      "vulnerabilite-economique"
+    ],
+    "created_at": "2026-06-02T16:09:17.408000+00:00",
+    "last_modified": "2026-06-03T09:34:58.366000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/un-indicateur-de-vulnerabilite-economique-evi-retrospectif-2/",
+    "datagouv_id": "6a1f002d0919e2de8ca9500e",
+    "publications": [
+      {
+        "datagouv_id": "6a1f002d0919e2de8ca9500e",
+        "url": "https://www.data.gouv.fr/fr/datasets/un-indicateur-de-vulnerabilite-economique-evi-retrospectif-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "0a0e104c-f14f-4226-bc5a-b8992d661aab",
+            "title": "ferdi-p147-the-retrospective-economic-vulnerability-index-2015-update.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-AboGKbonGun6wvceDkpVKxFj/ferdi-p147-the-retrospective-economic-vulnerability-index-2015-update.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:19.137000+00:00",
+            "last_modified": "2026-06-02T16:09:19.137000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "90085109-d341-478d-937c-8ebaa2fcfc22",
+            "title": "donnees-periode-1975-2018-mise-a-jour-2020-indicateur-de-vulnerabilite.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-CK7F4BjWfmoQFsiqNKzAxbLe/donnees-periode-1975-2018-mise-a-jour-2020-indicateur-de-vulnerabilite.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:18.875000+00:00",
+            "last_modified": "2026-06-02T16:09:18.875000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0005",
+    "title": "Indice d'engagement des Etats dans le processus d'intégration régionale",
+    "description": "**La Ferdi propose de renforcer le suivi de l’intégration régionale par un indice mesurant l’engagement des Etats membres d’une communauté économique régionale dans le processus d’intégration régionale.**\n\n<br />\n\nCet indice composite est élaboré à partir d’indicateurs mesurant la transposition et l’application par chaque Etat membre des textes communautaires. Le diagnostic est ainsi recentré sur le processus de décision des responsables publics, ce qui permet d’évacuer l’influence des facteurs indépendants de leur degré d’engagement sur les résultats des politiques d’intégration. Une première application de cet indice à l’intégration commerciale dans l’UEMOA a été réalisée en 2016.\\\n\\\nMise à jour : novembre 2019\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique",
+      "ferdi",
+      "gouvernance",
+      "indice-dintegration-regionale-uemoa-politiques-publiques-cooperation-regionale-gouvernance-economique-indicateurs-developpement-ferd",
+      "integration-regionale",
+      "uemoa"
+    ],
+    "created_at": "2026-06-02T16:09:20.524000+00:00",
+    "last_modified": "2026-06-03T09:42:10.043000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-dengagement-des-etats-dans-le-processus-dintegration-regionale-2/",
+    "datagouv_id": "6a1f0030753c3c29973e90e7",
+    "publications": [
+      {
+        "datagouv_id": "6a1f0030753c3c29973e90e7",
+        "url": "https://www.data.gouv.fr/fr/datasets/indice-dengagement-des-etats-dans-le-processus-dintegration-regionale-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "252d6e43-d0c8-4aa0-b9ba-f095611e0179",
+            "title": "donnees-indice-d-engagement-des-etats-dans-le-processus-d-integration.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-iFvQksea5Xt32Bin2rwh3frF/donnees-indice-d-engagement-des-etats-dans-le-processus-d-integration.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:21.484000+00:00",
+            "last_modified": "2026-06-02T16:09:21.484000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0006",
+    "title": "Base de données CoSMMA : Collaborative Smart Mapping of Mini-grid Action",
+    "description": "**Une cartographie intelligente des projets d’électrification décentralisée**\n\n<br />\n\nLa FERDI a initié un projet de cartographie intelligente des projets d’électrification décentralisée, la CoSMMA : Collaborative Smart Mapping of Mini-grid Action.\n\nL’ambition du projet CoSMMA est d’établir une cartographie intelligente des effets produits par les projets d’électrification décentralisée et d’identifier les meilleures pratiques. A cette fin la CoSMMA documente pour chaque projet ses caractéristiques techniques, économiques et organisationnelles ainsi que les effets observés par des évaluateurs de ces projets sur le bien-être économique social et environnemental des populations concernées.\n\nA ce jour, la base de données CoSMMA a collecté  2712 effets produits par 403 projets d’électrification décentralisée relevés par les auteurs de 125 études évaluatives publiées pour la plupart dans des revues scientifiques ou sinon dans des documents de travail soumis à comité de lecture.\n\nLa croissance au cours du temps des mises en service de systèmes décentralisés évalués dans des publications est le reflet de l’intérêt croissant porté par les développeurs aux projets d’électrification décentralisée.\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique",
+      "electrification-decentralisee",
+      "electrification-decentralisee-mini-reseaux-energie-acces-a-lelectricite-developpement-durable-impact-social-impact-environnemental-cosmma-ferdi",
+      "energie",
+      "ferdi",
+      "mini-grids"
+    ],
+    "created_at": "2026-06-02T16:09:22.750000+00:00",
+    "last_modified": "2026-06-03T09:50:07.735000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-cosmma-collaborative-smart-mapping-of-mini-grid-action-2/",
+    "datagouv_id": "6a1f003361d6b632aa05d853",
+    "publications": [
+      {
+        "datagouv_id": "6a1f003361d6b632aa05d853",
+        "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-cosmma-collaborative-smart-mapping-of-mini-grid-action-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "048f2957-1a3e-4399-b8a9-a9ca69b9f213",
+            "title": "data-cosmma-excel-file.xls",
+            "format": "xls",
+            "url": "https://ferdi.fr/dl/df-pVdSurLL6iDT9YWanzB2iE3m/data-cosmma-excel-file.xls",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:24.354000+00:00",
+            "last_modified": "2026-06-02T16:09:24.354000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "9fb8fc36-8476-4902-8d39-b5f1e02f1d8a",
+            "title": "read-me-collaborative-smart-mapping-of-mini-grid-action-cosmma.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-5jTgXxc3HJWxyxL3fT9hsczW/read-me-collaborative-smart-mapping-of-mini-grid-action-cosmma.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:24.174000+00:00",
+            "last_modified": "2026-06-02T16:09:24.174000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "7d2de294-1127-4719-b8ab-d430f0592fda",
+            "title": "data-cosmma-stata-file-recommande.dta",
+            "format": "dta",
+            "url": "https://ferdi.fr/dl/df-qcgBpgN3aLA39uJ83AzUGR9g/data-cosmma-stata-file-recommande.dta",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:23.933000+00:00",
+            "last_modified": "2026-06-02T16:09:23.933000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0007",
+    "title": "Indicateur d'intensité cyclonique au niveau pays",
+    "description": "**Nous proposons un indice d’intensité de l’activité cyclonique (IIC) calculé au niveau pays qui prend en compte plusieurs paramètres tels que la vitesse des vents, leur durée mais aussi la part du territoire affectée par l’événement cyclonique. L’indice est construit, et est non-nul, pour 128 pays et territoires touchés par l’activité cyclonique enregistrée sur la période 1970-2014 (3915 événements).**\n\n<br />\n\nLa plupart des rapports sur le changement climatique prédisent que l’intensité de l’activité cyclonique devrait s’accroître avec l’augmentation des températures moyennes globales. En revanche, l’activité cyclonique et son évolution sont et seront différentes selon les régions et pays. Afin de tenir compte des différents facteurs définissant l’intensité des cyclones, il est important de mesurer l’activité cyclonique à travers un indice qui va au-delà de la simple mesure de la vitesse des vents observée à l’échelle Saffir-Simpson.\\\n\\\nLes données primaires sont fournies par la National Oceanic and Atmospheric Administration (NOAA), plus précisément le National Climatic Data Center - International Best Track Archive for Climate Stewardship (IBTrACS). [http://www.ncdc.NOAA.gov/ibtracs/.](http://www.ncdc.noaa.gov/ibtracs)\\\nNous utilisons la version v03r07 de la base, dans sa version polygone où tout cyclone est fourni avec la séparation des différents territoires qu’il traverse. La base est publiée par l’UNEP/GRID Geneva (<http://preview.grid.unep.ch>/), IBTrACS ne fournissant initialement qu’un tracé de l’œil du cyclone sous forme de ligne.\n",
+    "license": "odc-by",
+    "tags": [
+      "catastrophes-naturelles",
+      "cyclones",
+      "ferdi",
+      "indice-dintensite-cyclonique-cyclones-tropicaux-changement-climatique-risques-naturels-vulnerabilite-climatique-donnees-climatiques-ibtracs-ferdi",
+      "vulnerabilite-climatique"
+    ],
+    "created_at": "2026-06-02T16:09:25.531000+00:00",
+    "last_modified": "2026-06-03T09:58:39.165000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-dintensite-cyclonique-au-niveau-pays-2/",
+    "datagouv_id": "6a1f0035e27644feef1196e4",
+    "publications": [
+      {
+        "datagouv_id": "6a1f0035e27644feef1196e4",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateur-dintensite-cyclonique-au-niveau-pays-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "67251ac2-bd45-4456-852a-cda6abfb9bf7",
+            "title": "ferdi-b180-an-indicator-of-intensity-of-cyclone-activity-at-country-level.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-nDZZBnu6huVgx66zirw8khu1/ferdi-b180-an-indicator-of-intensity-of-cyclone-activity-at-country-level.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:26.937000+00:00",
+            "last_modified": "2026-06-02T16:09:26.937000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "d738d0f5-778f-43ce-9522-57aee247116a",
+            "title": "ferdi-p210-un-indicateur-d-intensite-cyclonique-au-niveau-pays.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-EpdYcRJJtH3WbNbVf3AEbLVH/ferdi-p210-un-indicateur-d-intensite-cyclonique-au-niveau-pays.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:26.763000+00:00",
+            "last_modified": "2026-06-02T16:09:26.763000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0008",
+    "title": "Indice d'effort fiscal ajusté de la vulnérabilité (VATEI)",
+    "description": "**La Ferdi propose une estimation de l'effort fiscal qui prend en compte les différentes dimensions de la vulnérabilité structurelle.**\n\n<br />\n\nLa Ferdi propose une estimation de l'effort fiscal qui prend en compte les différentes dimensions de la vulnérabilité structurelle pour un large panel de pays en développement au cours des trois dernières décennies. La Ferdi utilise deux indices composites,  l'**indice de vulnérabilité économique** et l'**indice de capital humain** (Human Assets index -HAI) construits et utilisés par les Nations Unies pour identifier les pays les moins avancés et pour lesquels les séries historiques sont fournies par la Ferdi.\\\n\\\nLes résultats confirment notre idée que ces deux dimensions doivent être prises en compte dans l'évaluation de l'effort fiscal des pays en développement. En effet, nous constatons que la vulnérabilité économique est nuisible aux recettes fiscales tandis que le capital humain les améliore.\\\n\\\nCette estimation d'un nouvel indice d'effort fiscal est réalisée pour 120 pays en développement au cours de la période 1990-2012.\n",
+    "license": "odc-by",
+    "tags": [
+      "effort-fiscal",
+      "effort-fiscal-fiscalite-recettes-fiscales-vulnerabilite-economique-capital-humain-hai-evi-pays-en-developpement-finances-publiques-ferdi",
+      "ferdi",
+      "fiscalite",
+      "pays-en-developpement",
+      "vulnerabilite"
+    ],
+    "created_at": "2026-06-02T16:09:28.136000+00:00",
+    "last_modified": "2026-06-03T10:04:47.828000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-deffort-fiscal-ajuste-de-la-vulnerabilite-vatei-2/",
+    "datagouv_id": "6a1f0038f4f3ea1e075cc9bb",
+    "publications": [
+      {
+        "datagouv_id": "6a1f0038f4f3ea1e075cc9bb",
+        "url": "https://www.data.gouv.fr/fr/datasets/indice-deffort-fiscal-ajuste-de-la-vulnerabilite-vatei-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "95431cd8-5c24-40c2-bccb-9b615b505d49",
+            "title": "ferdi-p186-reassessing-tax-effort-in-developing-countries-a-proposal-of-a.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-ejJpqwvXnBPEEDHYHsGm6bgR/ferdi-p186-reassessing-tax-effort-in-developing-countries-a-proposal-of-a.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:29.094000+00:00",
+            "last_modified": "2026-06-02T16:09:29.094000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "c91e36ee-0a7b-4da6-8eb8-fb3ac8f6d39e",
+            "title": "donnees-indice-d-effort-fiscal-ajuste-de-la-vulnerabilite.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-D3ttmfUGbXYLSPPUVpsWPhSp/donnees-indice-d-effort-fiscal-ajuste-de-la-vulnerabilite.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:28.908000+00:00",
+            "last_modified": "2026-06-02T16:09:28.908000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0009",
+    "title": "Human Assets Index (HAI) ",
+    "description": "**La Ferdi travaille en collaboration avec UN-DESA à la construction de séries rétrospectives de l’indice HAI. Les derniers travaux statistiques couvrent la période 1990 à 2016 pour 145 pays en développement.**\n\n<br />\n\nL’indice HAI (Human Assets Index) est un indice composite d'éducation et de santé utilisé pour l’identification des PMA par le Comité des politiques de développement des Nations unies (UN-CDP), mais dont la disponibilité temporelle était jusqu’alors très limitée.\\\n\\\nLa Ferdi travaille en collaboration avec le Département des affaires économiques et sociales des Nations unies (UN-DESA) à la construction de séries rétrospectives de l’indice HAI qui permettent de suivre de façon synthétique les progrès accomplis, et qui sont utilisables pour les travaux de recherches en la matière.\n\nEn 2011, les travaux statistiques de Catherine Korachais, permettait d'obtenir l’indice HAI  en données annuelles pour la période 1970 à 2008.\n\nUne première mise à jour a été effectuée en 2014 (Mathilde Closset, Sosso Feindouno et Michaël Goujon).\n\nGrâce aux travaux récents de Sosso Feindouno et Michaël Goujon, l’indice HAI est maintenant disponible en données annuelles pour la période 1990 à 2016 pour 145 pays en développement.\n",
+    "license": "odc-by",
+    "tags": [
+      "capital-humain",
+      "developpement-humain",
+      "ferdi",
+      "hai",
+      "onu",
+      "pma"
+    ],
+    "created_at": "2026-06-02T16:09:30.305000+00:00",
+    "last_modified": "2026-06-03T10:12:56.160000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/human-assets-index-hai/",
+    "datagouv_id": "6a1f003a6145ea076f2f37e6",
+    "publications": [
+      {
+        "datagouv_id": "6a1f003a6145ea076f2f37e6",
+        "url": "https://www.data.gouv.fr/fr/datasets/human-assets-index-hai/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "85fe93b1-4cc8-467b-b786-dbca2fafc5c0",
+            "title": "ferdi-p179-human-assets-index-retrospective-series-2016-update.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-j8Xb3gamq6g2dPcnuf4NdnAE/ferdi-p179-human-assets-index-retrospective-series-2016-update.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:31.485000+00:00",
+            "last_modified": "2026-06-02T16:09:31.485000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "107153f7-ebe2-4421-a7e7-df5f4874b8ab",
+            "title": "data-series-retrospectives-de-l-indice-hai.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-eVFPqzmWbctKUAVbCR29Duc3/data-series-retrospectives-de-l-indice-hai.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:31.236000+00:00",
+            "last_modified": "2026-06-02T16:09:31.236000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0010",
+    "title": "Indice de Violence Interne (IVI)",
+    "description": "**L'Indice de Violence Interne (IVI) a pour but de comparer le niveau de violence interne pour 130 pays en développement.**\n\n<br />\n\nL'IVI est un indicateur composite de 9 variables rassemblées en 4 dimensions - conflits internes, criminalité, terrorisme, et violence politique. Il est basé uniquement sur des variables quantitatives, se démarquant des indicateurs de fragilité existants. Les données primaires pour les 9 variables proviennent de bases de données libres (UCDP/PRIO, IDMC, UNODC, GTD, CNTS). La plupart des variables portent sur la période 2008-2012.\n",
+    "license": "odc-by",
+    "tags": [
+      "conflits",
+      "ferdi",
+      "fragilite",
+      "pays-en-developpement",
+      "terrorisme",
+      "violence-interne",
+      "violence-interne-conflits-armes-criminalite-terrorisme-violence-politique-fragilite-securite-ivi-pays-en-developpement-ferdi"
+    ],
+    "created_at": "2026-06-02T16:09:32.710000+00:00",
+    "last_modified": "2026-06-03T12:05:44.990000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-de-violence-interne-ivi-2/",
+    "datagouv_id": "6a1f003ccdca49586fe5f76d",
+    "publications": [
+      {
+        "datagouv_id": "6a1f003ccdca49586fe5f76d",
+        "url": "https://www.data.gouv.fr/fr/datasets/indice-de-violence-interne-ivi-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "51fef52c-2d9b-4688-9ddc-3d3a23804cab",
+            "title": "ferdi-p151-internal-violence-index-a-composite-and-quantitative-measure-of.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-KXn41oHpgzqBAJvmiboiGe8A/ferdi-p151-internal-violence-index-a-composite-and-quantitative-measure-of.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:33.999000+00:00",
+            "last_modified": "2026-06-02T16:09:33.999000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "8e06acf8-0511-467d-990b-993c664316da",
+            "title": "ferdi-p151-indice-de-la-violence-interne-une-mesure-composite-et.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-evw9Cc3zXyWrfsPteVpALzfS/ferdi-p151-indice-de-la-violence-interne-une-mesure-composite-et.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:33.853000+00:00",
+            "last_modified": "2026-06-02T16:09:33.853000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "49b8332b-3a46-41d1-8191-0514af5a318c",
+            "title": "donnees-indice-de-violence-interne-ivi.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-pHUUfsExSyxtbqveYDj1sJ6m/donnees-indice-de-violence-interne-ivi.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:33.697000+00:00",
+            "last_modified": "2026-06-02T16:09:33.697000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0011",
+    "title": "Indicateurs démographiques, mortalité infanto-juvénile et fécondité en Afrique sub-saharienne",
+    "description": "**La Ferdi bénéficie d’un important travail de reconstitution de séries annuelles, relatives à la mortalité infanto-juvénile, à la fécondité et au niveau d'instruction en Afrique Sub-Saharienne par Michel Garenne, Directeur de recherches à l’IRD.**\n\n<br />\n\nSur le plan statistique, une grande incertitude entoure la qualité des données démographiques relatives à la mortalité, à la fécondité et à l'éducation. La couverture temporelle de ces données est aussi généralement faible.\n\nLa Ferdi bénéficie d’un important travail de reconstitution de séries annuelles, relatives à la mortalité infanto-juvénile, à la fécondité et au niveau d'instruction en Afrique Sub-Saharienne par Michel Garenne, chercheur à l'Institut Pasteur. Ces séries sont mises au point à partir des enquêtes DHS et sont sans doute les plus fiables dont on puisse disposer à ce jour. Ces séries, mises à jour régulièrement, couvrent plus d'une trentaine de pays africains sur la période de 1950 à nos jours.\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique-sub-saharienne",
+      "demographie",
+      "demographie-mortalite-infantile-fecondite-education-afrique-subsaharienne-dhs-developpement-humain-series-temporelles-ferdi",
+      "dhs",
+      "fecondite",
+      "ferdi",
+      "mortalite-infantile"
+    ],
+    "created_at": "2026-06-02T16:09:35.151000+00:00",
+    "last_modified": "2026-06-03T12:11:14.413000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-demographiques-mortalite-infanto-juvenile-et-fecondite-en-afrique-sub-saharienne-2/",
+    "datagouv_id": "6a1f003f5c2e2dde054f68c0",
+    "publications": [
+      {
+        "datagouv_id": "6a1f003f5c2e2dde054f68c0",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-demographiques-mortalite-infanto-juvenile-et-fecondite-en-afrique-sub-saharienne-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "2e1bae24-9e64-4ddd-9862-3793a0db8df9",
+            "title": "reconstruction-des-tendances-de-fecondite-en-milieu-urbain-et-rural-de.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-FYYgFi6hFga6EJxb1VRNnXNJ/reconstruction-des-tendances-de-fecondite-en-milieu-urbain-et-rural-de.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:37.185000+00:00",
+            "last_modified": "2026-06-02T16:09:37.185000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "6f700f07-3e9c-44ef-92c2-d6a57a9bd78f",
+            "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-Te547G3zkFaTmzLhemxNZpsR/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:37.026000+00:00",
+            "last_modified": "2026-06-02T16:09:37.026000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "8755d4c6-dc55-4e11-ae94-636ad73e15d4",
+            "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xls",
+            "format": "xls",
+            "url": "https://ferdi.fr/dl/df-VuLK59tnqMNQW6Jg1wPcEJaY/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xls",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:36.816000+00:00",
+            "last_modified": "2026-06-02T16:09:36.816000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "c88a2fe1-babd-41e1-967c-ebf299e8ca1e",
+            "title": "reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-B8vSjzb7n8DUyEVJRVzcS4FL/reconstruction-des-tendances-de-mortalite-des-moins-de-cinq-ans-en-afrique.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:36.653000+00:00",
+            "last_modified": "2026-06-02T16:09:36.653000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "b1185f86-03af-48f5-a47a-374ce48ca136",
+            "title": "series-statistiques-2015-reconstruction-des-tendances-de-fecondite-en.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-LV2f1FkiijoPfVFCubnTW81b/series-statistiques-2015-reconstruction-des-tendances-de-fecondite-en.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:36.313000+00:00",
+            "last_modified": "2026-06-02T16:09:36.313000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "f491923f-1bad-4d4d-a472-d72b0fb3374f",
+            "title": "series-statistiques-2015-periodes-tendances-du-niveau-d-instruction-en.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-eCVWj8A1gLUgNkpKxbUEuyNH/series-statistiques-2015-periodes-tendances-du-niveau-d-instruction-en.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:36.196000+00:00",
+            "last_modified": "2026-06-02T16:09:36.196000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "8fa733de-d16b-4010-ad8b-6820fa1ecf39",
+            "title": "series-statistiques-cohortes-2015-tendances-du-niveau-d-instruction-en.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-ZNR45ypqhHM6nopg4fxH7n6Q/series-statistiques-cohortes-2015-tendances-du-niveau-d-instruction-en.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:36.022000+00:00",
+            "last_modified": "2026-06-02T16:09:36.022000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0013",
+    "title": "Base de données sur les recettes fiscales en Afrique sub-saharienne, 1980-2010",
+    "description": "**La nouveauté de cette base de données réside dans le niveau de détail qui est fourni sur les sources de recettes fiscales pour un grand nombre de pays (41) et sur une longue période temporelle (1980-2010).**\n\n<br />\n\nLe papier associé à cette base (version française : Revue Economique du Développement - RED) décrit la construction de la base, tout en identifiant les problèmes liés aux statistiques de recettes fiscales en Afrique sub-saharienne, et en suggérant de possibles améliorations. Une analyse graphique souligne l’évolution du niveau des recettes dans le temps et suivant trois dimensions : les niveaux de revenus, l’importance relative des recettes fiscales issues des industries extractives, et les blocs commerciaux (zones de libre-échange et unions douanières).\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique-sub-saharienne",
+      "developpement",
+      "ferdi",
+      "fiscalite",
+      "recettes-fiscales",
+      "recettes-fiscales-fiscalite-afrique-subsaharienne-finances-publiques-mobilisation-des-ressources-interieures-recettes-extractives-donnees-fiscales-ferdi"
+    ],
+    "created_at": "2026-06-02T16:09:40.973000+00:00",
+    "last_modified": "2026-06-03T12:19:35.214000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-les-recettes-fiscales-en-afrique-sub-saharienne-1980-2010-2/",
+    "datagouv_id": "6a1f00459c85cfabd0c2355b",
+    "publications": [
+      {
+        "datagouv_id": "6a1f00459c85cfabd0c2355b",
+        "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-les-recettes-fiscales-en-afrique-sub-saharienne-1980-2010-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "204dc86c-b282-4c1b-a279-9ce8f7a4030a",
+            "title": "ferdi-i19-a-tax-revenue-dataset-for-sub-saharan-africa-1980-2010.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-NaGTBKqzHUcyvUacbeA9Urvs/ferdi-i19-a-tax-revenue-dataset-for-sub-saharan-africa-1980-2010.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:42.165000+00:00",
+            "last_modified": "2026-06-02T16:09:42.165000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "1774920c-f735-48e6-b908-ed2b480dff75",
+            "title": "donnees-recettes-fiscales-en-afrique-sub-saharienne-1980-2010.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-ZES67h9JYe5RqJSjHsz57mBu/donnees-recettes-fiscales-en-afrique-sub-saharienne-1980-2010.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:41.943000+00:00",
+            "last_modified": "2026-06-02T16:09:41.943000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0014",
+    "title": "Evaluer la corruption : comment comparer les indicateurs ?",
+    "description": "**La corruption, en affaiblissant les cadres institutionnels au travers desquels les acteurs économiques interagissent, constitue un frein important au développement économique. Par nature, ce phénomène est difficilement quantifiable.**\n\n<br />\n\nDe nombreuses initiatives ont vu le jour au cours des deux dernières décennies avec pour objectif de produire des mesures fiables de la corruption. Toutefois, pour un chercheur, il n’est pas aisé de se repérer dans la « jungle » de ces indicateurs de la corruption. Une étude approfondie de ces indicateurs s’impose souvent comme une première étape indispensable pour appréhender la corruption en tant que sujet de recherche empirique.\n\nL’objectif des travaux de Frédéric Lesné est précisément d’évaluer les principaux types d’indicateurs qui sont utilisés de façon plus ou moins interchangeable depuis le milieu des années 1990 pour l’étude des déterminants et effets de la corruption à l’échelle macroéconomique : les indicateurs basés sur des évaluations d’experts, ceux formés à partir d’enquêtes de perception et d’expérience de ménages et de chefs d’entreprises, et les indicateurs composites de la corruption. Cette étude se concentre sur les indicateurs pluriannuels à couverture mondiale ou régionale qui fournissent des scores comparables entre pays et dans le temps.\n",
+    "license": "odc-by",
+    "tags": [
+      "corruption",
+      "corruption-gouvernance-institutions-transparence-indicateurs-de-corruption-perception-de-la-corruption-developpement-economique-donnees-de-recherche-ferdi",
+      "ferdi",
+      "gouvernance",
+      "indicateurs",
+      "macroeconomie"
+    ],
+    "created_at": "2026-06-02T16:09:43.414000+00:00",
+    "last_modified": "2026-06-03T12:31:47.523000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/evaluer-la-corruption-comment-comparer-les-indicateurs-2/",
+    "datagouv_id": "6a1f0047755058e0bde4d10e",
+    "publications": [
+      {
+        "datagouv_id": "6a1f0047755058e0bde4d10e",
+        "url": "https://www.data.gouv.fr/fr/datasets/evaluer-la-corruption-comment-comparer-les-indicateurs-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "3cf5226a-944a-48db-a476-1f5a085517eb",
+            "title": "ferdi-i16-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-Ua88LNVcCT1zvCNMWL9CA63i/ferdi-i16-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:45.510000+00:00",
+            "last_modified": "2026-06-02T16:09:45.510000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "8bc6d1b4-9f05-434f-8c51-d6bd8037874e",
+            "title": "ferdi-i16-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-2eCfTKLvU5n4Ch9w1yfGmXfR/ferdi-i16-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:45.261000+00:00",
+            "last_modified": "2026-06-02T16:09:45.261000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "9f37decd-b6e8-4b3f-91ba-029acae2ec8b",
+            "title": "ferdi-b80-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-JMjQR3uY6ChJqWeFxApHy3kK/ferdi-b80-three-ways-to-assess-corruption-how-to-compare-indicators.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:45.077000+00:00",
+            "last_modified": "2026-06-02T16:09:45.077000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "c8d45c75-894e-4c97-811e-03d313804c16",
+            "title": "ferdi-b80-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-SRuzftYepMKa6gAfV93CBRnK/ferdi-b80-trois-facons-d-evaluer-la-corruption-comment-comparer-les.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:44.813000+00:00",
+            "last_modified": "2026-06-02T16:09:44.813000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0018",
+    "title": "Mesures de l'instabilité macroéconomique",
+    "description": "**Joël Cariolle montre l’intérêt de mesures de l’instabilité allant au-delà des simples mesures traditionnelles de l’ampleur de l’instabilité d’une variable.**\n\n<br />\n\nJoël Cariolle montre l’intérêt de mesures de l’instabilité allant au-delà des simples mesures traditionnelles de l’ampleur de l’instabilité d’une variable (basées généralement sur le calcul de l’écart-type de cette variable). En effet, des mesures basées sur le coefficient d’asymétrie (prédominance des chocs positifs ou négatifs) et le kurtosis (probabilité des chocs extrêmes) d’une distribution statistique peuvent apporter une information complémentaire sur les effets de l’instabilité, et peuvent se révéler parfois plus adaptées à l’étude de comportements économiques particuliers. Le principe de calcul de ces indicateurs, et leur intérêt, sont illustrés par le cas de l’instabilité des recettes d’exportation pour 134 pays (développés et en développement) sur la période 1970-2005.\n",
+    "license": "odc-by",
+    "tags": [
+      "developpement",
+      "exportations",
+      "ferdi",
+      "instabilite-economique-recettes-dexportation-volatilite-asymetrie-kurtosis-chocs-economiques-commerce-international-indicateurs-statistiques-ferdi",
+      "instabilite-macroeconomique",
+      "volatilite"
+    ],
+    "created_at": "2026-06-02T16:09:55.967000+00:00",
+    "last_modified": "2026-06-03T12:55:09.233000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/mesures-de-linstabilite-macroeconomique-2/",
+    "datagouv_id": "6a1f0054659040dbbe271cc8",
+    "publications": [
+      {
+        "datagouv_id": "6a1f0054659040dbbe271cc8",
+        "url": "https://www.data.gouv.fr/fr/datasets/mesures-de-linstabilite-macroeconomique-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "a5d920e9-a62c-4469-8ba5-1649e42cf9b2",
+            "title": "donnees-mesure-de-l-instabilite-des-exportations.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-p5bYy67U26iZhJXVsSLCJW5V/donnees-mesure-de-l-instabilite-des-exportations.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:57.101000+00:00",
+            "last_modified": "2026-06-02T16:09:57.101000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0019",
+    "title": "Indicateurs de sélectivité de l'aide",
+    "description": "Les indicateurs de sélectivité proposés par Sylviane Guillaumont-Jeanneney et Gwénolé Le Velly reposent sur l’idée que la qualité des politiques économiques des pays receveurs ne doit pas être le seul critère d’évaluation de la qualité de l’allocation de l’aide des donneurs.\n\n<br />\n\nIci la sélectivité de l’aide désigne une répartition géographique de l’aide donnant la préférence à la bonne gouvernance, et / ou à la pauvreté, à la vulnérabilité structurelle et à la faiblesse du capital humain des pays receveurs. Les indicateurs de sélectivité de l’aide pour chaque donneur sont alors calculés sous la forme de profils moyens des pays receveurs de son aide relatifs à chacun des quatre critères retenus. La mise à jour 2011 permet à ces indicateurs d'être maintenant disponibles sur la période 2003-2009.\n",
+    "license": "odc-by",
+    "tags": [
+      "aide-au-developpement",
+      "ferdi",
+      "gouvernance",
+      "pauvrete",
+      "selectivite"
+    ],
+    "created_at": "2026-06-02T16:09:58.259000+00:00",
+    "last_modified": "2026-06-03T12:57:07.193000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-selectivite-de-laide-2/",
+    "datagouv_id": "6a1f005658e3a791e5e02b9b",
+    "publications": [
+      {
+        "datagouv_id": "6a1f005658e3a791e5e02b9b",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-selectivite-de-laide-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "e0e6c36d-c074-4787-a089-46ed5f67aa03",
+            "title": "ferdi-i12-les-indicateurs-de-selectivite-de-l-aide-version-revisee-de-i06.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-wKJXhKHobNHaTUH2ctJPsBS2/ferdi-i12-les-indicateurs-de-selectivite-de-l-aide-version-revisee-de-i06.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:59.753000+00:00",
+            "last_modified": "2026-06-02T16:09:59.753000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "02cb3c6b-8ef2-40de-8f01-70efd9e0406b",
+            "title": "donnees-indicateurs-de-selectivite-de-l-aide.xls",
+            "format": "xls",
+            "url": "https://ferdi.fr/dl/df-EYwcCFB5xxXrp6YzaZA6uhoZ/donnees-indicateurs-de-selectivite-de-l-aide.xls",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:09:59.511000+00:00",
+            "last_modified": "2026-06-02T16:09:59.511000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0020",
+    "title": "Mesures des marges de préférences tarifaires",
+    "description": "**Céline Carrère propose une nouvelle mesure des marges de préférences tarifaires accordées par l'UE-27 à ses partenaires commerciaux.**\n\n<br />\n\nCette nouvelle mesure, dérivée de travaux théoriques, prend en compte non seulement la concurrence entre les partenaires commerciaux non-UE, mais également la compétition de ces partenaires avec les producteurs européens. Les marges préférentielles sont calculées pour chaque paire pays partenaire / produit, à partir d'une base de 222 pays et territoires et 5048 produits (classification HS6-2007), soit environ 1 120 000 marges pour l'année 2008. Ces résultats sont mis à disposition ici dans la base de données avec ceux de deux autres mesures plus standards de ces marges.\n",
+    "license": "odc-by",
+    "tags": [
+      "commerce-international",
+      "commerce-international-preferences-tarifaires-union-europeenne-accords-commerciaux-droits-de-douane-acces-au-marche-hs6-politique-commerciale-ferdi",
+      "developpement",
+      "ferdi",
+      "preferences-tarifaires",
+      "ue"
+    ],
+    "created_at": "2026-06-02T16:10:00.979000+00:00",
+    "last_modified": "2026-06-03T13:15:38.731000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/mesures-des-marges-de-preferences-tarifaires-2/",
+    "datagouv_id": "6a1f005998bd9e0ecc8d3acf",
+    "publications": [
+      {
+        "datagouv_id": "6a1f005998bd9e0ecc8d3acf",
+        "url": "https://www.data.gouv.fr/fr/datasets/mesures-des-marges-de-preferences-tarifaires-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "eccddee9-59ee-44a1-9be9-b16922f889fe",
+            "title": "ferdi-p19-a-new-measure-of-tariff-preference-margins-adjusted-for-import-and.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-9FAMYMD6sXYUq4D5BBmoxUT3/ferdi-p19-a-new-measure-of-tariff-preference-margins-adjusted-for-import-and.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:05.113000+00:00",
+            "last_modified": "2026-06-02T16:10:05.113000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "4ca5355c-4751-44d7-b920-edf1f315e7d6",
+            "title": "data-measures-of-preference-margins-east-timor-tmp-zimbabwe-zwe.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-HFkLSPwB23QeNdWeftUJ5U9Z/data-measures-of-preference-margins-east-timor-tmp-zimbabwe-zwe.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:04.487000+00:00",
+            "last_modified": "2026-06-02T16:10:04.487000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "690c30ad-8e44-4795-9d15-ce1fd0ad8c95",
+            "title": "data-measures-of-preference-margins-st-helena-shn-turkmenistan-tkm.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-qFtEuHriQGPFAUjmrMREXWEo/data-measures-of-preference-margins-st-helena-shn-turkmenistan-tkm.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:04.307000+00:00",
+            "last_modified": "2026-06-02T16:10:04.307000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "5f523066-51c5-402e-9bb5-ee1cbd66fd42",
+            "title": "data-measures-of-preference-margins-norway-nor-singapore-sgp.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-1QKgRULRCK1t16DabHSszTxV/data-measures-of-preference-margins-norway-nor-singapore-sgp.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:04.149000+00:00",
+            "last_modified": "2026-06-02T16:10:04.149000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "b3463a2b-d2b0-4d8a-8325-451e40cf52cd",
+            "title": "data-measures-of-preference-margins-marshall-islands-mhl-netherlands.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-CB78wR5oPnrwM38WnkGz9Au6/data-measures-of-preference-margins-marshall-islands-mhl-netherlands.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:03.860000+00:00",
+            "last_modified": "2026-06-02T16:10:03.860000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "801daf95-4356-4b9a-a022-39bc5f5881a5",
+            "title": "data-measures-of-preference-margins-st-lucia-lca-mexico-mex.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-Z1yZxGh8JvfCcDKmkThie7uF/data-measures-of-preference-margins-st-lucia-lca-mexico-mex.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:03.678000+00:00",
+            "last_modified": "2026-06-02T16:10:03.678000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "ddd834e7-0ea0-4881-8b6d-e47d728e843d",
+            "title": "data-measures-of-preference-margins-korea-kor-lybia-lby.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-55Bhb5sbksL3HbB8vaJKKsQ7/data-measures-of-preference-margins-korea-kor-lybia-lby.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:03.481000+00:00",
+            "last_modified": "2026-06-02T16:10:03.481000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "83e994a4-2c34-4c82-8f35-75d5717260cc",
+            "title": "data-measures-of-tariff-preference-margins-finland-fin-st-kitts-kna.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-BFBYssQmRQavQdtt2AtbiE1g/data-measures-of-tariff-preference-margins-finland-fin-st-kitts-kna.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:03.298000+00:00",
+            "last_modified": "2026-06-02T16:10:03.298000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "01d5dbdb-3daa-41c7-a82b-18e6621e9b3e",
+            "title": "data-measures-of-tariff-preference-margins-central-africa-caf-ethiopia.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-igjUPknkM7mRJ6KcFhJGXGF5/data-measures-of-tariff-preference-margins-central-africa-caf-ethiopia.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:03.118000+00:00",
+            "last_modified": "2026-06-02T16:10:03.118000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "85b71d3d-d98b-47ca-8b32-f54df4e93b7b",
+            "title": "data-measures-of-tariff-preference-margins-aruba-abw-bostwana-bwa.xlsx",
+            "format": "xlsx",
+            "url": "https://ferdi.fr/dl/df-xihnP4YyCWWrEZMV5Y2Swzqr/data-measures-of-tariff-preference-margins-aruba-abw-bostwana-bwa.xlsx",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:02.945000+00:00",
+            "last_modified": "2026-06-02T16:10:02.945000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0023",
+    "title": "Indicateurs de fragmentation ethnolinguistiques",
+    "description": "**Kelly Labart propose un guide critique des indicateurs de fragmentation ethnolinguistique présentant les principaux indicateurs disponibles et les critiques que l'on peut leur adresser.**\n\n<br />\n\nLes indicateurs de fragmentation ethnolinguistique, fréquemment utilisés comme la mesure d'une entrave au développement, posent de nombreux problèmes de source et de méthode. Kelly Labart propose un guide critique de ces indicateurs présentant les principaux indicateurs disponibles et les critiques que l'on peut leur adresser. La caractère exogène de ces indicateurs est également mis en doute, notamment en explorant la corrélation entre ces indicateurs et la géographie.\n",
+    "license": "odc-by",
+    "tags": [
+      "developpement",
+      "economie-politique",
+      "ferdi",
+      "fragmentation-ethnolinguistique",
+      "fragmentation-ethnolinguistique-diversite-ethnique-diversite-linguistique-developpement-economique-gouvernance-indicateurs-donnees-comparatives-ferdi"
+    ],
+    "created_at": "2026-06-02T16:10:12.223000+00:00",
+    "last_modified": "2026-06-03T14:16:57.991000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-fragmentation-ethnolinguistiques-2/",
+    "datagouv_id": "6a1f00645d5e28ba963e70a2",
+    "publications": [
+      {
+        "datagouv_id": "6a1f00645d5e28ba963e70a2",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-fragmentation-ethnolinguistiques-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "243c8fe5-6445-4980-9bb2-39ec98ae33d7",
+            "title": "ferdi-b10-what-is-hidden-behind-the-indicators-of-ethno-linguistic.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-tTf5RVYF57FkKyhh1chyAha2/ferdi-b10-what-is-hidden-behind-the-indicators-of-ethno-linguistic.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:13.771000+00:00",
+            "last_modified": "2026-06-02T16:10:13.771000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "d3f101ee-46c4-4d95-a100-799caab12314",
+            "title": "ferdi-i7-what-is-hidden-behind-the-indicators-of-ethnolinguistic-fragmentation.pdf",
+            "format": "pdf",
+            "url": "https://ferdi.fr/dl/df-ZQKJUBaWRLdV2NMBGfyJGAZk/ferdi-i7-what-is-hidden-behind-the-indicators-of-ethnolinguistic-fragmentation.pdf",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:13.591000+00:00",
+            "last_modified": "2026-06-02T16:10:13.591000+00:00",
+            "checksum": null
+          },
+          {
+            "id": "b12fab56-9687-44b5-a857-06dc1e9f3f7b",
+            "title": "donnees-indicateurs-de-fragmentation-ethnolinguistique.xls",
+            "format": "xls",
+            "url": "https://ferdi.fr/dl/df-z5pSveMeLFnnBm4jeyHcnhWA/donnees-indicateurs-de-fragmentation-ethnolinguistique.xls",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:13.343000+00:00",
+            "last_modified": "2026-06-02T16:10:13.343000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0024",
+    "title": "Indicateur des termes de l'échange environnementaux",
+    "description": "**Cet indicateur proposé par Jean-Marie Grether et Nicole A. Mathys mesure le rapport entre la teneur en pollution d’un dollar d’exportations et la teneur en pollution d’un dollar d’importation.**\n\n<br />\n\nIl y a un peu moins de quinze ans, Werner Antweiler a introduit le concept de Termes de l’échange environnementaux (Pollution Terms of Trade, PTT), et l’a défini comme le rapport entre le contenu moyen en pollution des exportations et le contenu moyen en pollution des importations. \\\n\\\nIntuitivement, cet indice devrait être inversement corrélé avec les gains nets environnementaux liés au commerce de biens puisque un pays peut choisir de se spécialiser dans la production de biens « propres » et d’importer les biens « sales » de ses partenaires (ce qui le conduit alors à un indice PTT inférieur à 1). Cette problématique est clairement liée à l’argument du « paradis du pollueur » selon lequel les pays à réglementation environnementale plus laxiste, très souvent des pays du Sud, tendent à attirer les industries polluantes, enregistrant ainsi des indices PTT plus élevés que ceux des pays riches.\n",
+    "license": "odc-by",
+    "tags": [
+      "commerce",
+      "commerce-et-environnement-pollution-termes-de-lechange-environnementaux-ptt-commerce-international-empreinte-environnementale-developpement-durable-ferdi",
+      "environnement",
+      "ferdi",
+      "pollution",
+      "termes-echange"
+    ],
+    "created_at": "2026-06-02T16:10:14.969000+00:00",
+    "last_modified": "2026-06-03T14:10:20.703000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-des-termes-de-lechange-environnementaux-2/",
+    "datagouv_id": "6a1f00675d5e28ba963e70a3",
+    "publications": [
+      {
+        "datagouv_id": "6a1f00675d5e28ba963e70a3",
+        "url": "https://www.data.gouv.fr/fr/datasets/indicateur-des-termes-de-lechange-environnementaux-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "1f98833b-c697-4013-b420-bbcfba87160a",
+            "title": "donnees-indicateurs-des-termes-de-l-echange-environnementaux-termes-de.xls",
+            "format": "xls",
+            "url": "https://ferdi.fr/dl/df-EW2bPcpbvbjo125QNGAUQWS5/donnees-indicateurs-des-termes-de-l-echange-environnementaux-termes-de.xls",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:15.700000+00:00",
+            "last_modified": "2026-06-02T16:10:15.700000+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0025",
+    "title": "Base de données sur la fiscalité minière en Afrique",
+    "description": "La Ferdi donne accès à une base de données sur la législation fiscale et le régime fiscal qui s’appliquent aux mines d’or industrielles dans plus d’une vingtaine de pays africains.\n\n<br />\n\nEn partenariat avec le Centre d’Etudes et de Recherches sur le Développement International (CERDI), l’International Centre for Tax and Development (ICTD), l’Ecole Normale Supérieure de Lyon (ENS Lyon) et le Ministère français de l’Europe et des Affaires Etrangères (MEAE), la Ferdi donne accès à [une importante base de données](https://fiscalite-miniere.ferdi.fr/), qui recense sur une longue période les principaux textes juridiques fiscaux et détaille les principaux impôts à la charge des sociétés minières. Cette base de données est mise à la disposition du public depuis septembre 2016 et dispose de son propre site web depuis octobre 2018. Mise à jour chaque année, elle couvre aujourd’hui 22 pays francophones, anglophones et lusophones, et permet d’améliorer la transparence de l’information fiscale dans le secteur extractif.\n\nPlus de 1300 textes juridiques ont été nécessaires à la construction de la base qui présente trois innovations majeures : (i) un recensement par pays des impôts, droits et taxes (taux, assiette, exonérations) dus en phase de recherche et en phase d’exploitation d’un projet minier aurifère; (ii) une profondeur historique inédite pouvant remonter jusque dans les années 1980; (iii) l’association de chaque information fiscale à sa source légale.\n\nLes outils proposés permettent de : 1) comprendre les particularités de la fiscalité minière en comparaison du régime général, 2) connaître l’évolution de la fiscalité minière, 3) comparer la fiscalité minière entre pays africains, 4) comparer la fiscalité minière entre projets d’un même pays, 5) apprécier le partage de la rente minière entre Etat et investisseurs.\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique",
+      "ferdi",
+      "fiscalite-miniere",
+      "mines",
+      "or"
+    ],
+    "created_at": "2026-06-02T16:10:17.035000+00:00",
+    "last_modified": "2026-06-02T16:52:40.343000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-la-fiscalite-miniere-en-afrique-2/",
+    "datagouv_id": "6a1f00694a6b50a71ac8ce81",
+    "publications": [
+      {
+        "datagouv_id": "6a1f00694a6b50a71ac8ce81",
+        "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-la-fiscalite-miniere-en-afrique-2/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "25529a3f-f114-4deb-bc0a-4d338e8d0c4c",
+            "title": "Application en ligne — Base fiscalité minière Afrique",
+            "format": "html",
+            "url": "https://fiscalite-miniere.ferdi.fr/",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:10:18.189000+00:00",
+            "last_modified": "2026-06-09T05:20:19.950700+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0026",
+    "title": "Indice de vulnérabilité multidimensionnelle (MVI)",
+    "description": "**En 2022, la Ferdi est associée aux travaux du panel de Haut niveau des Nations unies pour le développement d’un indice de vulnérabilité multidimensionnelle (MVI).**\n\n<br />\n\nLe 17 mars 2022, le président de la 76e session de l’Assemblée générale des Nations unies, Abdulla Shahid, a lancé le travail du Panel de haut niveau chargé du développement d’un indice de vulnérabilité multidimensionnelle (MVI) qui doit lui être remis avant la fin de l’année. \\\n\\\nPatrick Guillaumont et Laurent Wagner sont intervenus en ouverture de la première séance du Panel de haut niveau le 28 mars pour présenter les conclusions du rapport des Nations unies P*ossible Development and Uses of Multi-Dimensional Vulnerability Indices. Analysis and Recommendations* dont ils étaient les lead authors et qui doit servir de base aux travaux du Panel.\\\n\\\nDans son intervention, Patrick Guillaumont a souligné que pour pouvoir être un instrument guidant la politique internationale, l’indice de vulnérabilité multidimensionnelle doit remplir les 3 critères suivants : 1/ l’indice doit être réellement multidimensionnel (économique, environnemental et social), 2/ il doit être universel -ne serait-ce que pour pouvoir comparer la vulnérabilité entre les pays-, 3/ il doit permettre de séparer ce qui est exogène ou structurel de ce qui dépend de la politique présente des pays. \\\n\\\nSosso Feindouno et Laurent Wagner, chargés de recherche à la Ferdi, ont été chargés par les Nations unies de coordonner les travaux du Panel de haut niveau.\n\nCopyright\n\n**Version : 2021-12-20\\\n© Nations unies**\n",
+    "license": "odc-by",
+    "tags": [
+      "ferdi",
+      "mvi",
+      "onu",
+      "pays-en-developpement",
+      "vulnerabilite-multidimensionnelle"
+    ],
+    "created_at": "2026-06-02T16:04:29.176000+00:00",
+    "last_modified": "2026-06-02T17:02:38.453000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-de-vulnerabilite-multidimensionnelle-mvi-1/",
+    "datagouv_id": "6a1eff0deb408a8b0585ddf5",
+    "publications": [
+      {
+        "datagouv_id": "6a1eff0deb408a8b0585ddf5",
+        "url": "https://www.data.gouv.fr/fr/datasets/indice-de-vulnerabilite-multidimensionnelle-mvi-1/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "6c14a5af-27a0-4bbf-a2dd-36134c3e7a50",
+            "title": "Page FERDI — Indice de vulnérabilité multidimensionnelle",
+            "format": "html",
+            "url": "https://ferdi.fr/donnees/indice-de-vulnerabilite-multidimensionnelle",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:04:31.045000+00:00",
+            "last_modified": "2026-06-03T04:30:48.704005+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ferdi_id": "FERDI-DATA-0027",
+    "title": "Détermination de la charge fiscale des opérateurs de réseaux mobiles en Afrique",
+    "description": "**Le Cerdi en partenariat avec la Ferdi met à disposition une application en ligne permettant d’estimer la charge fiscale supportée par les entreprises de téléphonie mobile dans 25 pays d'Afrique.**\n\n<br />\n\nLes auteurs, Faycal Sawadogo (doctorant Cerdi et assistant recherche Ferdi) et Mohamed Aliou Tounkara (assistant recherche Ferdi) déterminent le Taux Effectif Moyen d’Imposition (TEMI) rapporté à l'activité d'une entreprise de télécommunication représentative TELCO, construite à partir de la base de données GSMA Intelligence.\n\nCe projet de recherche, mené sous la direction de Grégoire Rota-Graziosi, directeur du Cerdi, a pour objectif de doter les chercheurs et les décideurs d'un outil de calcul du niveau de taxation adéquat pour les télécoms.\n\nL’outil comporte également des sections d'analyse comprenant une ventilation des recettes fiscales et du TEMI entre la fiscalité de droit commun et la fiscalité particulière au secteur des télécommunications, les institutions bénéficiaires, et une section de comparaison intersectorielle. La comparaison intersectorielle porte sur trois secteurs : les télécommunications, le secteur minier aurifère et un secteur standard sans imposition particulière. L'application permet également de donner la main à chaque utilisateur qui peut ainsi modifier les paramètres, les hypothèses et les données associés à l'analyse.\n\nCet outil a été conçu par le Centre d’études et de recherche sur le développement international (CERDI CNRS-UCA) en partenariat avec la Fondation pour les études et recherches sur le développement international (FERDI) sous l’égide de l’Initiative pour le développement et la gouvernance mondiale (IDGM+).\n\n**Accès :** <https://data.cerdi.uca.fr/telecom/>\n\n**Programme :** Fiscalité et développement\n",
+    "license": "odc-by",
+    "tags": [
+      "afrique",
+      "cerdi",
+      "charge-fiscale",
+      "ferdi",
+      "fiscalite",
+      "telecom"
+    ],
+    "created_at": "2026-06-02T16:04:32.232000+00:00",
+    "last_modified": "2026-06-02T17:15:08.835000+00:00",
+    "organization": "Fondation pour les Études et Recherches sur le Développement International",
+    "datagouv_url": "https://www.data.gouv.fr/fr/datasets/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique-1/",
+    "datagouv_id": "6a1eff10d4bf2d11fa771fac",
+    "publications": [
+      {
+        "datagouv_id": "6a1eff10d4bf2d11fa771fac",
+        "url": "https://www.data.gouv.fr/fr/datasets/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique-1/",
+        "account": "FERDI",
+        "resources": [
+          {
+            "id": "a309340e-18c9-4585-a6d2-389ecdbacbf1",
+            "title": "Application en ligne — Charge fiscale télécom Afrique",
+            "format": "html",
+            "url": "https://ferdi.fr/donnees/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique",
+            "filesize": null,
+            "mime": null,
+            "created_at": "2026-06-02T16:04:33.260000+00:00",
+            "last_modified": "2026-06-02T17:15:23.105384+00:00",
+            "checksum": null
+          }
+        ]
+      }
+    ]
+  }
+]

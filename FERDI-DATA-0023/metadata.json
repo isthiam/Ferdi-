@@ -1,0 +1,60 @@
+{
+  "ferdi_id": "FERDI-DATA-0023",
+  "title": "Indicateurs de fragmentation ethnolinguistiques",
+  "description": "**Kelly Labart propose un guide critique des indicateurs de fragmentation ethnolinguistique présentant les principaux indicateurs disponibles et les critiques que l'on peut leur adresser.**\n\n<br />\n\nLes indicateurs de fragmentation ethnolinguistique, fréquemment utilisés comme la mesure d'une entrave au développement, posent de nombreux problèmes de source et de méthode. Kelly Labart propose un guide critique de ces indicateurs présentant les principaux indicateurs disponibles et les critiques que l'on peut leur adresser. La caractère exogène de ces indicateurs est également mis en doute, notamment en explorant la corrélation entre ces indicateurs et la géographie.\n",
+  "license": "odc-by",
+  "tags": [
+    "developpement",
+    "economie-politique",
+    "ferdi",
+    "fragmentation-ethnolinguistique",
+    "fragmentation-ethnolinguistique-diversite-ethnique-diversite-linguistique-developpement-economique-gouvernance-indicateurs-donnees-comparatives-ferdi"
+  ],
+  "created_at": "2026-06-02T16:10:12.223000+00:00",
+  "last_modified": "2026-06-03T14:16:57.991000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-fragmentation-ethnolinguistiques-2/",
+  "datagouv_id": "6a1f00645d5e28ba963e70a2",
+  "publications": [
+    {
+      "datagouv_id": "6a1f00645d5e28ba963e70a2",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-fragmentation-ethnolinguistiques-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "243c8fe5-6445-4980-9bb2-39ec98ae33d7",
+          "title": "ferdi-b10-what-is-hidden-behind-the-indicators-of-ethno-linguistic.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-tTf5RVYF57FkKyhh1chyAha2/ferdi-b10-what-is-hidden-behind-the-indicators-of-ethno-linguistic.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:13.771000+00:00",
+          "last_modified": "2026-06-02T16:10:13.771000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "d3f101ee-46c4-4d95-a100-799caab12314",
+          "title": "ferdi-i7-what-is-hidden-behind-the-indicators-of-ethnolinguistic-fragmentation.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-ZQKJUBaWRLdV2NMBGfyJGAZk/ferdi-i7-what-is-hidden-behind-the-indicators-of-ethnolinguistic-fragmentation.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:13.591000+00:00",
+          "last_modified": "2026-06-02T16:10:13.591000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "b12fab56-9687-44b5-a857-06dc1e9f3f7b",
+          "title": "donnees-indicateurs-de-fragmentation-ethnolinguistique.xls",
+          "format": "xls",
+          "url": "https://ferdi.fr/dl/df-z5pSveMeLFnnBm4jeyHcnhWA/donnees-indicateurs-de-fragmentation-ethnolinguistique.xls",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:13.343000+00:00",
+          "last_modified": "2026-06-02T16:10:13.343000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

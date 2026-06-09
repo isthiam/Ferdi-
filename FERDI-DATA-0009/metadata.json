@@ -1,0 +1,50 @@
+{
+  "ferdi_id": "FERDI-DATA-0009",
+  "title": "Human Assets Index (HAI) ",
+  "description": "**La Ferdi travaille en collaboration avec UN-DESA à la construction de séries rétrospectives de l’indice HAI. Les derniers travaux statistiques couvrent la période 1990 à 2016 pour 145 pays en développement.**\n\n<br />\n\nL’indice HAI (Human Assets Index) est un indice composite d'éducation et de santé utilisé pour l’identification des PMA par le Comité des politiques de développement des Nations unies (UN-CDP), mais dont la disponibilité temporelle était jusqu’alors très limitée.\\\n\\\nLa Ferdi travaille en collaboration avec le Département des affaires économiques et sociales des Nations unies (UN-DESA) à la construction de séries rétrospectives de l’indice HAI qui permettent de suivre de façon synthétique les progrès accomplis, et qui sont utilisables pour les travaux de recherches en la matière.\n\nEn 2011, les travaux statistiques de Catherine Korachais, permettait d'obtenir l’indice HAI  en données annuelles pour la période 1970 à 2008.\n\nUne première mise à jour a été effectuée en 2014 (Mathilde Closset, Sosso Feindouno et Michaël Goujon).\n\nGrâce aux travaux récents de Sosso Feindouno et Michaël Goujon, l’indice HAI est maintenant disponible en données annuelles pour la période 1990 à 2016 pour 145 pays en développement.\n",
+  "license": "odc-by",
+  "tags": [
+    "capital-humain",
+    "developpement-humain",
+    "ferdi",
+    "hai",
+    "onu",
+    "pma"
+  ],
+  "created_at": "2026-06-02T16:09:30.305000+00:00",
+  "last_modified": "2026-06-03T10:12:56.160000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/human-assets-index-hai/",
+  "datagouv_id": "6a1f003a6145ea076f2f37e6",
+  "publications": [
+    {
+      "datagouv_id": "6a1f003a6145ea076f2f37e6",
+      "url": "https://www.data.gouv.fr/fr/datasets/human-assets-index-hai/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "85fe93b1-4cc8-467b-b786-dbca2fafc5c0",
+          "title": "ferdi-p179-human-assets-index-retrospective-series-2016-update.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-j8Xb3gamq6g2dPcnuf4NdnAE/ferdi-p179-human-assets-index-retrospective-series-2016-update.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:31.485000+00:00",
+          "last_modified": "2026-06-02T16:09:31.485000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "107153f7-ebe2-4421-a7e7-df5f4874b8ab",
+          "title": "data-series-retrospectives-de-l-indice-hai.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-eVFPqzmWbctKUAVbCR29Duc3/data-series-retrospectives-de-l-indice-hai.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:31.236000+00:00",
+          "last_modified": "2026-06-02T16:09:31.236000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

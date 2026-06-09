@@ -1,0 +1,50 @@
+{
+  "ferdi_id": "FERDI-DATA-0013",
+  "title": "Base de données sur les recettes fiscales en Afrique sub-saharienne, 1980-2010",
+  "description": "**La nouveauté de cette base de données réside dans le niveau de détail qui est fourni sur les sources de recettes fiscales pour un grand nombre de pays (41) et sur une longue période temporelle (1980-2010).**\n\n<br />\n\nLe papier associé à cette base (version française : Revue Economique du Développement - RED) décrit la construction de la base, tout en identifiant les problèmes liés aux statistiques de recettes fiscales en Afrique sub-saharienne, et en suggérant de possibles améliorations. Une analyse graphique souligne l’évolution du niveau des recettes dans le temps et suivant trois dimensions : les niveaux de revenus, l’importance relative des recettes fiscales issues des industries extractives, et les blocs commerciaux (zones de libre-échange et unions douanières).\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique-sub-saharienne",
+    "developpement",
+    "ferdi",
+    "fiscalite",
+    "recettes-fiscales",
+    "recettes-fiscales-fiscalite-afrique-subsaharienne-finances-publiques-mobilisation-des-ressources-interieures-recettes-extractives-donnees-fiscales-ferdi"
+  ],
+  "created_at": "2026-06-02T16:09:40.973000+00:00",
+  "last_modified": "2026-06-03T12:19:35.214000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-les-recettes-fiscales-en-afrique-sub-saharienne-1980-2010-2/",
+  "datagouv_id": "6a1f00459c85cfabd0c2355b",
+  "publications": [
+    {
+      "datagouv_id": "6a1f00459c85cfabd0c2355b",
+      "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-les-recettes-fiscales-en-afrique-sub-saharienne-1980-2010-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "204dc86c-b282-4c1b-a279-9ce8f7a4030a",
+          "title": "ferdi-i19-a-tax-revenue-dataset-for-sub-saharan-africa-1980-2010.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-NaGTBKqzHUcyvUacbeA9Urvs/ferdi-i19-a-tax-revenue-dataset-for-sub-saharan-africa-1980-2010.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:42.165000+00:00",
+          "last_modified": "2026-06-02T16:09:42.165000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "1774920c-f735-48e6-b908-ed2b480dff75",
+          "title": "donnees-recettes-fiscales-en-afrique-sub-saharienne-1980-2010.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-ZES67h9JYe5RqJSjHsz57mBu/donnees-recettes-fiscales-en-afrique-sub-saharienne-1980-2010.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:41.943000+00:00",
+          "last_modified": "2026-06-02T16:09:41.943000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

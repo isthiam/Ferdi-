@@ -1,0 +1,38 @@
+{
+  "ferdi_id": "FERDI-DATA-0025",
+  "title": "Base de données sur la fiscalité minière en Afrique",
+  "description": "La Ferdi donne accès à une base de données sur la législation fiscale et le régime fiscal qui s’appliquent aux mines d’or industrielles dans plus d’une vingtaine de pays africains.\n\n<br />\n\nEn partenariat avec le Centre d’Etudes et de Recherches sur le Développement International (CERDI), l’International Centre for Tax and Development (ICTD), l’Ecole Normale Supérieure de Lyon (ENS Lyon) et le Ministère français de l’Europe et des Affaires Etrangères (MEAE), la Ferdi donne accès à [une importante base de données](https://fiscalite-miniere.ferdi.fr/), qui recense sur une longue période les principaux textes juridiques fiscaux et détaille les principaux impôts à la charge des sociétés minières. Cette base de données est mise à la disposition du public depuis septembre 2016 et dispose de son propre site web depuis octobre 2018. Mise à jour chaque année, elle couvre aujourd’hui 22 pays francophones, anglophones et lusophones, et permet d’améliorer la transparence de l’information fiscale dans le secteur extractif.\n\nPlus de 1300 textes juridiques ont été nécessaires à la construction de la base qui présente trois innovations majeures : (i) un recensement par pays des impôts, droits et taxes (taux, assiette, exonérations) dus en phase de recherche et en phase d’exploitation d’un projet minier aurifère; (ii) une profondeur historique inédite pouvant remonter jusque dans les années 1980; (iii) l’association de chaque information fiscale à sa source légale.\n\nLes outils proposés permettent de : 1) comprendre les particularités de la fiscalité minière en comparaison du régime général, 2) connaître l’évolution de la fiscalité minière, 3) comparer la fiscalité minière entre pays africains, 4) comparer la fiscalité minière entre projets d’un même pays, 5) apprécier le partage de la rente minière entre Etat et investisseurs.\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique",
+    "ferdi",
+    "fiscalite-miniere",
+    "mines",
+    "or"
+  ],
+  "created_at": "2026-06-02T16:10:17.035000+00:00",
+  "last_modified": "2026-06-02T16:52:40.343000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-la-fiscalite-miniere-en-afrique-2/",
+  "datagouv_id": "6a1f00694a6b50a71ac8ce81",
+  "publications": [
+    {
+      "datagouv_id": "6a1f00694a6b50a71ac8ce81",
+      "url": "https://www.data.gouv.fr/fr/datasets/base-de-donnees-sur-la-fiscalite-miniere-en-afrique-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "25529a3f-f114-4deb-bc0a-4d338e8d0c4c",
+          "title": "Application en ligne — Base fiscalité minière Afrique",
+          "format": "html",
+          "url": "https://fiscalite-miniere.ferdi.fr/",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:18.189000+00:00",
+          "last_modified": "2026-06-09T05:20:19.950700+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

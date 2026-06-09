@@ -1,0 +1,50 @@
+{
+  "ferdi_id": "FERDI-DATA-0004",
+  "title": "Un indicateur de vulnérabilité économique (EVI) rétrospectif",
+  "description": "**La vulnérabilité économique peut être définie comme la probabilité que le développement économique d'un pays puisse être entravée par des chocs exogènes imprévus (Guillaumont, 2008 ; 2009). La Ferdi a contribué dans le passé à la définition de l'Indicateur de Vulnérabilité Economique (EVI) qui est un des trois critères servant à l'identification des Pays les Moins Avancés par les Nations Unies. Cet indicateur a également été proposé pour servir de critère d'allocation de l'aide publique au développement.**\n\n<br />\n\nCet indicateur est un indice synthétique de la vulnérabilité structurelle, indépendant de la résilience, composé de l'ampleur des chocs et de l'exposition aux chocs. L'EVI est la moyenne arithmétique simple de ces deux composantes, avec les pondérations suivantes dans l'indice 2012 et les examens de 2015  :\n\n\\- Le sous-indice d'exposition, qui est une moyenne pondérée de 5 indices composants : taille de la population, éloignement des marchés mondiaux, concentration des exportations, part des l'agriculture, la sylviculture et la pêche dans le PIB et la part de la population vivant dans une zone côtière peu élevée.\n\n- Le sous-indice des chocs, qui est une moyenne pondérée de 3 indices composants : les victimes de catastrophes naturelles, l'instabilité de la production agricole et l'instabilité dans les exportations de biens et de services. \n",
+  "license": "odc-by",
+  "tags": [
+    "chocs-externes",
+    "economic-vulnerability-index-evi-vulnerabilite-economique-pma-chocs-exogenes-developpement-durable-aide-au-developpement-donnees-ouvertes-ferdi",
+    "evi",
+    "ferdi",
+    "pays-en-developpement",
+    "vulnerabilite-economique"
+  ],
+  "created_at": "2026-06-02T16:09:17.408000+00:00",
+  "last_modified": "2026-06-03T09:34:58.366000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/un-indicateur-de-vulnerabilite-economique-evi-retrospectif-2/",
+  "datagouv_id": "6a1f002d0919e2de8ca9500e",
+  "publications": [
+    {
+      "datagouv_id": "6a1f002d0919e2de8ca9500e",
+      "url": "https://www.data.gouv.fr/fr/datasets/un-indicateur-de-vulnerabilite-economique-evi-retrospectif-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "0a0e104c-f14f-4226-bc5a-b8992d661aab",
+          "title": "ferdi-p147-the-retrospective-economic-vulnerability-index-2015-update.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-AboGKbonGun6wvceDkpVKxFj/ferdi-p147-the-retrospective-economic-vulnerability-index-2015-update.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:19.137000+00:00",
+          "last_modified": "2026-06-02T16:09:19.137000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "90085109-d341-478d-937c-8ebaa2fcfc22",
+          "title": "donnees-periode-1975-2018-mise-a-jour-2020-indicateur-de-vulnerabilite.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-CK7F4BjWfmoQFsiqNKzAxbLe/donnees-periode-1975-2018-mise-a-jour-2020-indicateur-de-vulnerabilite.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:18.875000+00:00",
+          "last_modified": "2026-06-02T16:09:18.875000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

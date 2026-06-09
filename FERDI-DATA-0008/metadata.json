@@ -1,0 +1,50 @@
+{
+  "ferdi_id": "FERDI-DATA-0008",
+  "title": "Indice d'effort fiscal ajusté de la vulnérabilité (VATEI)",
+  "description": "**La Ferdi propose une estimation de l'effort fiscal qui prend en compte les différentes dimensions de la vulnérabilité structurelle.**\n\n<br />\n\nLa Ferdi propose une estimation de l'effort fiscal qui prend en compte les différentes dimensions de la vulnérabilité structurelle pour un large panel de pays en développement au cours des trois dernières décennies. La Ferdi utilise deux indices composites,  l'**indice de vulnérabilité économique** et l'**indice de capital humain** (Human Assets index -HAI) construits et utilisés par les Nations Unies pour identifier les pays les moins avancés et pour lesquels les séries historiques sont fournies par la Ferdi.\\\n\\\nLes résultats confirment notre idée que ces deux dimensions doivent être prises en compte dans l'évaluation de l'effort fiscal des pays en développement. En effet, nous constatons que la vulnérabilité économique est nuisible aux recettes fiscales tandis que le capital humain les améliore.\\\n\\\nCette estimation d'un nouvel indice d'effort fiscal est réalisée pour 120 pays en développement au cours de la période 1990-2012.\n",
+  "license": "odc-by",
+  "tags": [
+    "effort-fiscal",
+    "effort-fiscal-fiscalite-recettes-fiscales-vulnerabilite-economique-capital-humain-hai-evi-pays-en-developpement-finances-publiques-ferdi",
+    "ferdi",
+    "fiscalite",
+    "pays-en-developpement",
+    "vulnerabilite"
+  ],
+  "created_at": "2026-06-02T16:09:28.136000+00:00",
+  "last_modified": "2026-06-03T10:04:47.828000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-deffort-fiscal-ajuste-de-la-vulnerabilite-vatei-2/",
+  "datagouv_id": "6a1f0038f4f3ea1e075cc9bb",
+  "publications": [
+    {
+      "datagouv_id": "6a1f0038f4f3ea1e075cc9bb",
+      "url": "https://www.data.gouv.fr/fr/datasets/indice-deffort-fiscal-ajuste-de-la-vulnerabilite-vatei-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "95431cd8-5c24-40c2-bccb-9b615b505d49",
+          "title": "ferdi-p186-reassessing-tax-effort-in-developing-countries-a-proposal-of-a.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-ejJpqwvXnBPEEDHYHsGm6bgR/ferdi-p186-reassessing-tax-effort-in-developing-countries-a-proposal-of-a.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:29.094000+00:00",
+          "last_modified": "2026-06-02T16:09:29.094000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "c91e36ee-0a7b-4da6-8eb8-fb3ac8f6d39e",
+          "title": "donnees-indice-d-effort-fiscal-ajuste-de-la-vulnerabilite.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-D3ttmfUGbXYLSPPUVpsWPhSp/donnees-indice-d-effort-fiscal-ajuste-de-la-vulnerabilite.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:28.908000+00:00",
+          "last_modified": "2026-06-02T16:09:28.908000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

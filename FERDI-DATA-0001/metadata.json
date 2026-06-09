@@ -1,0 +1,110 @@
+{
+  "ferdi_id": "FERDI-DATA-0001",
+  "title": "Cartographie des investisseurs d’impact en Afrique",
+  "description": "Cette cartographie recense de la manière la plus exhaustive possible les investisseurs d’impact opérant sur le continent africain et fournit des informations générales sur ces derniers.\n\n<br />\n\nDans le cadre de sa Chaire Investissement d’Impact, la Fondation pour les Études et Recherches sur le Développement International (Ferdi) a réalisé en 2024 une [étude afin d’identifier les investisseurs d’impact](https://ferdi.fr/publications/l-investissement-d-impact-en-afrique-enseignements-d-une-cartographie-du-secteur) opérant en Afrique et d’évaluer leurs caractéristiques. La base de données qui accompagne cette étude est en libre accès sur cette page et comprend : \n\n* les données d'étude (fichier Excel)\n* un document \"Méthodologie\" à lire avant utilisation des données.\n\nSi la base de données est librement accessible et téléchargeable, il convient de ne pas l’utiliser pour un usage commercial. En outre, à chaque utilisation, les utilisateurs doivent citer l’étude initiale dans sa version française ou anglaise :  \n\n*  Léon, F. et Rabary, S. (2024). « L’investissement d’impact en Afrique : enseignements d’une cartographie du secteur », Rapport Ferdi, 84 p. \n* Léon, F. and Rabary, S. (2024). “Impact investing in Africa: a 2024 analytical map”, FERDI Report, 76 p.  \n",
+  "license": "odc-by",
+  "tags": [
+    "afrique",
+    "analyse-sectorielle",
+    "capital-investissement",
+    "cartographie",
+    "developpement-durable",
+    "developpement-economique",
+    "donnees-de-recherche",
+    "esg",
+    "ferdi",
+    "finance-a-impact",
+    "finance-durable",
+    "financement-du-developpement",
+    "fonds-dinvestissement",
+    "impact-environnemental",
+    "impact-social",
+    "inclusion-financiere",
+    "investissement-dimpact",
+    "investisseurs-dimpact",
+    "odd",
+    "open-data"
+  ],
+  "created_at": "2026-06-02T09:28:43.832000+00:00",
+  "last_modified": "2026-06-02T09:29:00.943000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique-1/",
+  "datagouv_id": "6a1ea24c70ba35b76e4576e1",
+  "publications": [
+    {
+      "datagouv_id": "6a1ea24c70ba35b76e4576e1",
+      "url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique-1/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "f8060bbd-15a7-4b21-8436-600c1e5403f3",
+          "title": "a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique.pdf",
+          "format": "pdf",
+          "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092846/a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique.pdf",
+          "filesize": 196878,
+          "mime": "application/pdf",
+          "created_at": "2026-06-02T09:28:46.237000+00:00",
+          "last_modified": "2026-06-02T09:28:46.401000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "8b5644dc-314e-40e4-b93d-e2348d29c65b",
+          "title": "to-read-methodology-mapping-of-africa-s-impact-investors.pdf",
+          "format": "pdf",
+          "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092845/to-read-methodology-mapping-of-africa-s-impact-investors.pdf",
+          "filesize": 172999,
+          "mime": "application/pdf",
+          "created_at": "2026-06-02T09:28:46.170000+00:00",
+          "last_modified": "2026-06-02T09:28:46.305000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "f7a9f864-0a4e-47b9-9cf4-52b30c47a709",
+          "title": "database-impact-investing-in-africa-ferdi-2025.xlsx",
+          "format": "xlsx",
+          "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique-1/20260602-092845/database-impact-investing-in-africa-ferdi-2025.xlsx",
+          "filesize": 78312,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "created_at": "2026-06-02T09:28:46.109000+00:00",
+          "last_modified": "2026-06-02T09:28:46.603000+00:00",
+          "checksum": null
+        }
+      ]
+    },
+    {
+      "datagouv_id": "675859aad5dddd8cbfa26b69",
+      "url": "https://www.data.gouv.fr/fr/datasets/cartographie-des-investisseurs-dimpact-en-afrique/",
+      "account": "Compte personnel (Issakha THIAM)",
+      "resources": [
+        {
+          "id": "e8f44168-4fce-4c3d-831c-67d9fc87d00c",
+          "title": "a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique (1).pdf",
+          "format": "pdf",
+          "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique/20241210-150931/a-lire-methodologie-cartographie-des-investisseurs-d-impact-en-afrique-1-.pdf",
+          "filesize": 196878,
+          "mime": null,
+          "created_at": "2024-12-10T15:09:31.369000+00:00",
+          "last_modified": "2024-12-10T15:09:31.500000+00:00",
+          "checksum": {
+            "type": "sha1",
+            "value": "4338217d58f7e3e651b28a0e684830b996417885"
+          }
+        },
+        {
+          "id": "e59a681d-a939-4b8c-aaa9-c552380e69e3",
+          "title": "database-impact-investing-in-africa-ferdi.xlsx",
+          "format": "xlsx",
+          "url": "https://static.data.gouv.fr/resources/cartographie-des-investisseurs-dimpact-en-afrique/20241210-150931/database-impact-investing-in-africa-ferdi.xlsx",
+          "filesize": 66723,
+          "mime": null,
+          "created_at": "2024-12-10T15:09:31.348000+00:00",
+          "last_modified": "2024-12-10T15:09:31.476000+00:00",
+          "checksum": {
+            "type": "sha1",
+            "value": "3f12df33db0dfe62378f77c5ede18a334a1d056d"
+          }
+        }
+      ]
+    }
+  ]
+}

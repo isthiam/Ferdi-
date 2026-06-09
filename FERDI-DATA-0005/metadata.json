@@ -1,0 +1,39 @@
+{
+  "ferdi_id": "FERDI-DATA-0005",
+  "title": "Indice d'engagement des Etats dans le processus d'intégration régionale",
+  "description": "**La Ferdi propose de renforcer le suivi de l’intégration régionale par un indice mesurant l’engagement des Etats membres d’une communauté économique régionale dans le processus d’intégration régionale.**\n\n<br />\n\nCet indice composite est élaboré à partir d’indicateurs mesurant la transposition et l’application par chaque Etat membre des textes communautaires. Le diagnostic est ainsi recentré sur le processus de décision des responsables publics, ce qui permet d’évacuer l’influence des facteurs indépendants de leur degré d’engagement sur les résultats des politiques d’intégration. Une première application de cet indice à l’intégration commerciale dans l’UEMOA a été réalisée en 2016.\\\n\\\nMise à jour : novembre 2019\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique",
+    "ferdi",
+    "gouvernance",
+    "indice-dintegration-regionale-uemoa-politiques-publiques-cooperation-regionale-gouvernance-economique-indicateurs-developpement-ferd",
+    "integration-regionale",
+    "uemoa"
+  ],
+  "created_at": "2026-06-02T16:09:20.524000+00:00",
+  "last_modified": "2026-06-03T09:42:10.043000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indice-dengagement-des-etats-dans-le-processus-dintegration-regionale-2/",
+  "datagouv_id": "6a1f0030753c3c29973e90e7",
+  "publications": [
+    {
+      "datagouv_id": "6a1f0030753c3c29973e90e7",
+      "url": "https://www.data.gouv.fr/fr/datasets/indice-dengagement-des-etats-dans-le-processus-dintegration-regionale-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "252d6e43-d0c8-4aa0-b9ba-f095611e0179",
+          "title": "donnees-indice-d-engagement-des-etats-dans-le-processus-d-integration.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-iFvQksea5Xt32Bin2rwh3frF/donnees-indice-d-engagement-des-etats-dans-le-processus-d-integration.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:21.484000+00:00",
+          "last_modified": "2026-06-02T16:09:21.484000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

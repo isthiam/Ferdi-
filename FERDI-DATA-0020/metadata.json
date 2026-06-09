@@ -1,0 +1,138 @@
+{
+  "ferdi_id": "FERDI-DATA-0020",
+  "title": "Mesures des marges de préférences tarifaires",
+  "description": "**Céline Carrère propose une nouvelle mesure des marges de préférences tarifaires accordées par l'UE-27 à ses partenaires commerciaux.**\n\n<br />\n\nCette nouvelle mesure, dérivée de travaux théoriques, prend en compte non seulement la concurrence entre les partenaires commerciaux non-UE, mais également la compétition de ces partenaires avec les producteurs européens. Les marges préférentielles sont calculées pour chaque paire pays partenaire / produit, à partir d'une base de 222 pays et territoires et 5048 produits (classification HS6-2007), soit environ 1 120 000 marges pour l'année 2008. Ces résultats sont mis à disposition ici dans la base de données avec ceux de deux autres mesures plus standards de ces marges.\n",
+  "license": "odc-by",
+  "tags": [
+    "commerce-international",
+    "commerce-international-preferences-tarifaires-union-europeenne-accords-commerciaux-droits-de-douane-acces-au-marche-hs6-politique-commerciale-ferdi",
+    "developpement",
+    "ferdi",
+    "preferences-tarifaires",
+    "ue"
+  ],
+  "created_at": "2026-06-02T16:10:00.979000+00:00",
+  "last_modified": "2026-06-03T13:15:38.731000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/mesures-des-marges-de-preferences-tarifaires-2/",
+  "datagouv_id": "6a1f005998bd9e0ecc8d3acf",
+  "publications": [
+    {
+      "datagouv_id": "6a1f005998bd9e0ecc8d3acf",
+      "url": "https://www.data.gouv.fr/fr/datasets/mesures-des-marges-de-preferences-tarifaires-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "eccddee9-59ee-44a1-9be9-b16922f889fe",
+          "title": "ferdi-p19-a-new-measure-of-tariff-preference-margins-adjusted-for-import-and.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-9FAMYMD6sXYUq4D5BBmoxUT3/ferdi-p19-a-new-measure-of-tariff-preference-margins-adjusted-for-import-and.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:05.113000+00:00",
+          "last_modified": "2026-06-02T16:10:05.113000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "4ca5355c-4751-44d7-b920-edf1f315e7d6",
+          "title": "data-measures-of-preference-margins-east-timor-tmp-zimbabwe-zwe.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-HFkLSPwB23QeNdWeftUJ5U9Z/data-measures-of-preference-margins-east-timor-tmp-zimbabwe-zwe.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:04.487000+00:00",
+          "last_modified": "2026-06-02T16:10:04.487000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "690c30ad-8e44-4795-9d15-ce1fd0ad8c95",
+          "title": "data-measures-of-preference-margins-st-helena-shn-turkmenistan-tkm.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-qFtEuHriQGPFAUjmrMREXWEo/data-measures-of-preference-margins-st-helena-shn-turkmenistan-tkm.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:04.307000+00:00",
+          "last_modified": "2026-06-02T16:10:04.307000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "5f523066-51c5-402e-9bb5-ee1cbd66fd42",
+          "title": "data-measures-of-preference-margins-norway-nor-singapore-sgp.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-1QKgRULRCK1t16DabHSszTxV/data-measures-of-preference-margins-norway-nor-singapore-sgp.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:04.149000+00:00",
+          "last_modified": "2026-06-02T16:10:04.149000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "b3463a2b-d2b0-4d8a-8325-451e40cf52cd",
+          "title": "data-measures-of-preference-margins-marshall-islands-mhl-netherlands.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-CB78wR5oPnrwM38WnkGz9Au6/data-measures-of-preference-margins-marshall-islands-mhl-netherlands.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:03.860000+00:00",
+          "last_modified": "2026-06-02T16:10:03.860000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "801daf95-4356-4b9a-a022-39bc5f5881a5",
+          "title": "data-measures-of-preference-margins-st-lucia-lca-mexico-mex.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-Z1yZxGh8JvfCcDKmkThie7uF/data-measures-of-preference-margins-st-lucia-lca-mexico-mex.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:03.678000+00:00",
+          "last_modified": "2026-06-02T16:10:03.678000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "ddd834e7-0ea0-4881-8b6d-e47d728e843d",
+          "title": "data-measures-of-preference-margins-korea-kor-lybia-lby.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-55Bhb5sbksL3HbB8vaJKKsQ7/data-measures-of-preference-margins-korea-kor-lybia-lby.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:03.481000+00:00",
+          "last_modified": "2026-06-02T16:10:03.481000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "83e994a4-2c34-4c82-8f35-75d5717260cc",
+          "title": "data-measures-of-tariff-preference-margins-finland-fin-st-kitts-kna.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-BFBYssQmRQavQdtt2AtbiE1g/data-measures-of-tariff-preference-margins-finland-fin-st-kitts-kna.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:03.298000+00:00",
+          "last_modified": "2026-06-02T16:10:03.298000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "01d5dbdb-3daa-41c7-a82b-18e6621e9b3e",
+          "title": "data-measures-of-tariff-preference-margins-central-africa-caf-ethiopia.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-igjUPknkM7mRJ6KcFhJGXGF5/data-measures-of-tariff-preference-margins-central-africa-caf-ethiopia.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:03.118000+00:00",
+          "last_modified": "2026-06-02T16:10:03.118000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "85b71d3d-d98b-47ca-8b32-f54df4e93b7b",
+          "title": "data-measures-of-tariff-preference-margins-aruba-abw-bostwana-bwa.xlsx",
+          "format": "xlsx",
+          "url": "https://ferdi.fr/dl/df-xihnP4YyCWWrEZMV5Y2Swzqr/data-measures-of-tariff-preference-margins-aruba-abw-bostwana-bwa.xlsx",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:10:02.945000+00:00",
+          "last_modified": "2026-06-02T16:10:02.945000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

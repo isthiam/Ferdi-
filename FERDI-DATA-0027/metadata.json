@@ -1,0 +1,39 @@
+{
+  "ferdi_id": "FERDI-DATA-0027",
+  "title": "Détermination de la charge fiscale des opérateurs de réseaux mobiles en Afrique",
+  "description": "**Le Cerdi en partenariat avec la Ferdi met à disposition une application en ligne permettant d’estimer la charge fiscale supportée par les entreprises de téléphonie mobile dans 25 pays d'Afrique.**\n\n<br />\n\nLes auteurs, Faycal Sawadogo (doctorant Cerdi et assistant recherche Ferdi) et Mohamed Aliou Tounkara (assistant recherche Ferdi) déterminent le Taux Effectif Moyen d’Imposition (TEMI) rapporté à l'activité d'une entreprise de télécommunication représentative TELCO, construite à partir de la base de données GSMA Intelligence.\n\nCe projet de recherche, mené sous la direction de Grégoire Rota-Graziosi, directeur du Cerdi, a pour objectif de doter les chercheurs et les décideurs d'un outil de calcul du niveau de taxation adéquat pour les télécoms.\n\nL’outil comporte également des sections d'analyse comprenant une ventilation des recettes fiscales et du TEMI entre la fiscalité de droit commun et la fiscalité particulière au secteur des télécommunications, les institutions bénéficiaires, et une section de comparaison intersectorielle. La comparaison intersectorielle porte sur trois secteurs : les télécommunications, le secteur minier aurifère et un secteur standard sans imposition particulière. L'application permet également de donner la main à chaque utilisateur qui peut ainsi modifier les paramètres, les hypothèses et les données associés à l'analyse.\n\nCet outil a été conçu par le Centre d’études et de recherche sur le développement international (CERDI CNRS-UCA) en partenariat avec la Fondation pour les études et recherches sur le développement international (FERDI) sous l’égide de l’Initiative pour le développement et la gouvernance mondiale (IDGM+).\n\n**Accès :** <https://data.cerdi.uca.fr/telecom/>\n\n**Programme :** Fiscalité et développement\n",
+  "license": "odc-by",
+  "tags": [
+    "afrique",
+    "cerdi",
+    "charge-fiscale",
+    "ferdi",
+    "fiscalite",
+    "telecom"
+  ],
+  "created_at": "2026-06-02T16:04:32.232000+00:00",
+  "last_modified": "2026-06-02T17:15:08.835000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique-1/",
+  "datagouv_id": "6a1eff10d4bf2d11fa771fac",
+  "publications": [
+    {
+      "datagouv_id": "6a1eff10d4bf2d11fa771fac",
+      "url": "https://www.data.gouv.fr/fr/datasets/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique-1/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "a309340e-18c9-4585-a6d2-389ecdbacbf1",
+          "title": "Application en ligne — Charge fiscale télécom Afrique",
+          "format": "html",
+          "url": "https://ferdi.fr/donnees/determination-de-la-charge-fiscale-des-operateurs-de-reseaux-mobiles-en-afrique",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:04:33.260000+00:00",
+          "last_modified": "2026-06-02T17:15:23.105384+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

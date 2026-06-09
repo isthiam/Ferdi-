@@ -1,0 +1,49 @@
+{
+  "ferdi_id": "FERDI-DATA-0007",
+  "title": "Indicateur d'intensité cyclonique au niveau pays",
+  "description": "**Nous proposons un indice d’intensité de l’activité cyclonique (IIC) calculé au niveau pays qui prend en compte plusieurs paramètres tels que la vitesse des vents, leur durée mais aussi la part du territoire affectée par l’événement cyclonique. L’indice est construit, et est non-nul, pour 128 pays et territoires touchés par l’activité cyclonique enregistrée sur la période 1970-2014 (3915 événements).**\n\n<br />\n\nLa plupart des rapports sur le changement climatique prédisent que l’intensité de l’activité cyclonique devrait s’accroître avec l’augmentation des températures moyennes globales. En revanche, l’activité cyclonique et son évolution sont et seront différentes selon les régions et pays. Afin de tenir compte des différents facteurs définissant l’intensité des cyclones, il est important de mesurer l’activité cyclonique à travers un indice qui va au-delà de la simple mesure de la vitesse des vents observée à l’échelle Saffir-Simpson.\\\n\\\nLes données primaires sont fournies par la National Oceanic and Atmospheric Administration (NOAA), plus précisément le National Climatic Data Center - International Best Track Archive for Climate Stewardship (IBTrACS). [http://www.ncdc.NOAA.gov/ibtracs/.](http://www.ncdc.noaa.gov/ibtracs)\\\nNous utilisons la version v03r07 de la base, dans sa version polygone où tout cyclone est fourni avec la séparation des différents territoires qu’il traverse. La base est publiée par l’UNEP/GRID Geneva (<http://preview.grid.unep.ch>/), IBTrACS ne fournissant initialement qu’un tracé de l’œil du cyclone sous forme de ligne.\n",
+  "license": "odc-by",
+  "tags": [
+    "catastrophes-naturelles",
+    "cyclones",
+    "ferdi",
+    "indice-dintensite-cyclonique-cyclones-tropicaux-changement-climatique-risques-naturels-vulnerabilite-climatique-donnees-climatiques-ibtracs-ferdi",
+    "vulnerabilite-climatique"
+  ],
+  "created_at": "2026-06-02T16:09:25.531000+00:00",
+  "last_modified": "2026-06-03T09:58:39.165000+00:00",
+  "organization": "Fondation pour les Études et Recherches sur le Développement International",
+  "datagouv_url": "https://www.data.gouv.fr/fr/datasets/indicateur-dintensite-cyclonique-au-niveau-pays-2/",
+  "datagouv_id": "6a1f0035e27644feef1196e4",
+  "publications": [
+    {
+      "datagouv_id": "6a1f0035e27644feef1196e4",
+      "url": "https://www.data.gouv.fr/fr/datasets/indicateur-dintensite-cyclonique-au-niveau-pays-2/",
+      "account": "FERDI",
+      "resources": [
+        {
+          "id": "67251ac2-bd45-4456-852a-cda6abfb9bf7",
+          "title": "ferdi-b180-an-indicator-of-intensity-of-cyclone-activity-at-country-level.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-nDZZBnu6huVgx66zirw8khu1/ferdi-b180-an-indicator-of-intensity-of-cyclone-activity-at-country-level.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:26.937000+00:00",
+          "last_modified": "2026-06-02T16:09:26.937000+00:00",
+          "checksum": null
+        },
+        {
+          "id": "d738d0f5-778f-43ce-9522-57aee247116a",
+          "title": "ferdi-p210-un-indicateur-d-intensite-cyclonique-au-niveau-pays.pdf",
+          "format": "pdf",
+          "url": "https://ferdi.fr/dl/df-EpdYcRJJtH3WbNbVf3AEbLVH/ferdi-p210-un-indicateur-d-intensite-cyclonique-au-niveau-pays.pdf",
+          "filesize": null,
+          "mime": null,
+          "created_at": "2026-06-02T16:09:26.763000+00:00",
+          "last_modified": "2026-06-02T16:09:26.763000+00:00",
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}
